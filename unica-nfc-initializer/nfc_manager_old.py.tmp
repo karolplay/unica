@@ -1,0 +1,2 @@
+fatal: path 'unica-nfc-initializer/nfc_manager.py' exists, but not 'nfc_manager.py'
+hint: Did you mean 'b1a603a:unica-nfc-initializer/nfc_manager.py' aka 'b1a603a:./nfc_manager.py'?

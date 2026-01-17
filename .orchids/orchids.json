@@ -1,0 +1,9 @@
+{
+  "projectId": "37aad903-cbfb-43a2-9574-6bd6db0ccf4e",
+  "createdAt": 1765333172855,
+  "version": "1.0",
+  "startupCommands": [
+    "bun install; bun run dev"
+  ],
+  "vercelProjectId": "prj_Hv0Y5Hqez1423Q7QkQzLJlsZghwX"
+}

@@ -1,0 +1,1515 @@
+2026-01-13 10:59:58 [INFO] Starting UNICA NFC Initializer
+2026-01-13 11:00:13 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 11:00:13 [INFO] Target Tag UID: 04708FB21F1E90
+2026-01-13 11:00:14 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 11:00:14 [INFO] Attempting authentication with default key...
+2026-01-13 11:00:14 [WARNING] Default key auth failed: P1 Fail: 911C
+2026-01-13 11:00:14 [INFO] Attempting authentication with production key...
+2026-01-13 11:00:14 [ERROR] Production key auth failed: P1 Fail: 911C
+2026-01-13 11:00:14 [ERROR] Initialization failed for IVI FC177102, UID 04708FB21F1E90: SDM Config Failed: Authentication failed with both default and production keys: P1 Fail: 911C
+2026-01-13 11:00:23 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 11:00:23 [INFO] Target Tag UID: 046F8FB21F1E90
+2026-01-13 11:00:24 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 11:00:24 [INFO] Attempting authentication with default key...
+2026-01-13 11:00:24 [WARNING] Default key auth failed: P1 Fail: 911C
+2026-01-13 11:00:24 [INFO] Attempting authentication with production key...
+2026-01-13 11:00:24 [ERROR] Production key auth failed: P1 Fail: 911C
+2026-01-13 11:00:24 [ERROR] Initialization failed for IVI FC177102, UID 046F8FB21F1E90: SDM Config Failed: Authentication failed with both default and production keys: P1 Fail: 911C
+2026-01-13 11:00:30 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 11:00:30 [INFO] Target Tag UID: 046F8FB21F1E90
+2026-01-13 11:00:30 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 11:00:30 [INFO] Attempting authentication with default key...
+2026-01-13 11:00:30 [WARNING] Default key auth failed: P1 Fail: 911C
+2026-01-13 11:00:30 [INFO] Attempting authentication with production key...
+2026-01-13 11:00:30 [ERROR] Production key auth failed: P1 Fail: 911C
+2026-01-13 11:00:30 [ERROR] Initialization failed for IVI FC177102, UID 046F8FB21F1E90: SDM Config Failed: Authentication failed with both default and production keys: P1 Fail: 911C
+2026-01-13 11:07:01 [INFO] Starting UNICA NFC Initializer
+2026-01-13 11:07:13 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 11:07:13 [INFO] Target Tag UID: 04708FB21F1E90
+2026-01-13 11:07:13 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 11:07:13 [INFO] Attempting authentication with default key...
+2026-01-13 11:07:13 [WARNING] Default key auth failed: P1 Fail: 911C (Command not supported. The tag might be in ISO mode or NDEF app context. Try re-placing the tag.)
+2026-01-13 11:07:13 [INFO] Attempting authentication with production key...
+2026-01-13 11:07:13 [ERROR] Production key auth failed: P1 Fail: 911C (Command not supported. The tag might be in ISO mode or NDEF app context. Try re-placing the tag.)
+2026-01-13 11:07:13 [ERROR] Initialization failed for IVI FC177102, UID 04708FB21F1E90: SDM Config Failed: Authentication failed with both default and production keys: P1 Fail: 911C (Command not supported. The tag might be in ISO mode or NDEF app context. Try re-placing the tag.)
+2026-01-13 11:07:28 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 11:07:28 [INFO] Target Tag UID: 046F8FB21F1E90
+2026-01-13 11:07:29 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 11:07:29 [INFO] Attempting authentication with default key...
+2026-01-13 11:07:29 [WARNING] Default key auth failed: P1 Fail: 911C (Command not supported. The tag might be in ISO mode or NDEF app context. Try re-placing the tag.)
+2026-01-13 11:07:29 [INFO] Attempting authentication with production key...
+2026-01-13 11:07:29 [ERROR] Production key auth failed: P1 Fail: 911C (Command not supported. The tag might be in ISO mode or NDEF app context. Try re-placing the tag.)
+2026-01-13 11:07:29 [ERROR] Initialization failed for IVI FC177102, UID 046F8FB21F1E90: SDM Config Failed: Authentication failed with both default and production keys: P1 Fail: 911C (Command not supported. The tag might be in ISO mode or NDEF app context. Try re-placing the tag.)
+2026-01-13 11:07:43 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 11:07:43 [INFO] Target Tag UID: 04718FB21F1E90
+2026-01-13 11:07:44 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 11:07:44 [INFO] Attempting authentication with default key...
+2026-01-13 11:07:44 [WARNING] Default key auth failed: P1 Fail: 911C (Command not supported. The tag might be in ISO mode or NDEF app context. Try re-placing the tag.)
+2026-01-13 11:07:44 [INFO] Attempting authentication with production key...
+2026-01-13 11:07:44 [ERROR] Production key auth failed: P1 Fail: 911C (Command not supported. The tag might be in ISO mode or NDEF app context. Try re-placing the tag.)
+2026-01-13 11:07:44 [ERROR] Initialization failed for IVI FC177102, UID 04718FB21F1E90: SDM Config Failed: Authentication failed with both default and production keys: P1 Fail: 911C (Command not supported. The tag might be in ISO mode or NDEF app context. Try re-placing the tag.)
+2026-01-13 11:10:20 [INFO] Starting UNICA NFC Initializer
+2026-01-13 11:10:44 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 11:10:44 [INFO] Target Tag UID: 046F8FB21F1E90
+2026-01-13 11:10:44 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 11:10:44 [INFO] Attempting authentication with default key...
+2026-01-13 11:10:44 [WARNING] Default key auth failed: P1 Fail: 6D00
+2026-01-13 11:10:44 [INFO] Attempting authentication with production key...
+2026-01-13 11:10:44 [ERROR] Production key auth failed: P1 Fail: 6D00
+2026-01-13 11:10:44 [ERROR] Initialization failed for IVI FC177102, UID 046F8FB21F1E90: SDM Config Failed: Authentication failed with both default and production keys: P1 Fail: 6D00
+2026-01-13 11:10:54 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 11:10:54 [INFO] Target Tag UID: 04708FB21F1E90
+2026-01-13 11:10:54 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 11:10:54 [INFO] Attempting authentication with default key...
+2026-01-13 11:10:54 [WARNING] Default key auth failed: P1 Fail: 6D00
+2026-01-13 11:10:54 [INFO] Attempting authentication with production key...
+2026-01-13 11:10:54 [ERROR] Production key auth failed: P1 Fail: 6D00
+2026-01-13 11:10:54 [ERROR] Initialization failed for IVI FC177102, UID 04708FB21F1E90: SDM Config Failed: Authentication failed with both default and production keys: P1 Fail: 6D00
+2026-01-13 11:13:37 [INFO] Starting UNICA NFC Initializer
+2026-01-13 11:13:54 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 11:13:54 [INFO] Target Tag UID: 04708FB21F1E90
+2026-01-13 11:13:54 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 11:13:55 [INFO] Attempting authentication with default key...
+2026-01-13 11:13:55 [WARNING] Default key auth failed: P1 Fail: 6D00
+2026-01-13 11:13:55 [INFO] Attempting authentication with production key...
+2026-01-13 11:13:55 [ERROR] Production key auth failed: P1 Fail: 6D00
+2026-01-13 11:13:55 [ERROR] Initialization failed for IVI FC177102, UID 04708FB21F1E90: SDM Config Failed: Authentication failed with both default and production keys: P1 Fail: 6D00
+2026-01-13 11:14:03 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 11:14:03 [INFO] Target Tag UID: 04718FB21F1E90
+2026-01-13 11:14:03 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 11:14:04 [INFO] Attempting authentication with default key...
+2026-01-13 11:14:04 [WARNING] Default key auth failed: P1 Fail: 6D00
+2026-01-13 11:14:04 [INFO] Attempting authentication with production key...
+2026-01-13 11:14:04 [ERROR] Production key auth failed: P1 Fail: 6D00
+2026-01-13 11:14:04 [ERROR] Initialization failed for IVI FC177102, UID 04718FB21F1E90: SDM Config Failed: Authentication failed with both default and production keys: P1 Fail: 6D00
+2026-01-13 11:14:14 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 11:14:14 [INFO] Target Tag UID: 04708FB21F1E90
+2026-01-13 11:14:14 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 11:14:15 [INFO] Attempting authentication with default key...
+2026-01-13 11:14:15 [WARNING] Default key auth failed: P1 Fail: 6D00
+2026-01-13 11:14:15 [INFO] Attempting authentication with production key...
+2026-01-13 11:14:15 [ERROR] Production key auth failed: P1 Fail: 6D00
+2026-01-13 11:14:15 [ERROR] Initialization failed for IVI FC177102, UID 04708FB21F1E90: SDM Config Failed: Authentication failed with both default and production keys: P1 Fail: 6D00
+2026-01-13 11:17:21 [INFO] Starting UNICA NFC Initializer
+2026-01-13 11:17:44 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 11:17:44 [INFO] Target Tag UID: 04708FB21F1E90
+2026-01-13 11:17:44 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 11:17:44 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 11:17:44 [INFO] Context verified with 'ISO Select PICC'
+2026-01-13 11:17:44 [INFO] Attempting authentication with default key...
+2026-01-13 11:17:44 [WARNING] Default key auth failed: Error 911C: Command Aborted (Tag stuck in NDEF mode? PICC selection failed)
+2026-01-13 11:17:44 [INFO] Attempting authentication with production key...
+2026-01-13 11:17:44 [ERROR] Production key auth failed: Error 911C: Command Aborted (Tag stuck in NDEF mode? PICC selection failed)
+2026-01-13 11:17:44 [ERROR] Initialization failed for IVI FC177102, UID 04708FB21F1E90: SDM Config Failed: Authentication failed with both default and production keys: Error 911C: Command Aborted (Tag stuck in NDEF mode? PICC selection failed)
+2026-01-13 11:18:09 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 11:18:09 [INFO] Target Tag UID: 046F8FB21F1E90
+2026-01-13 11:18:09 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 11:18:09 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 11:18:09 [INFO] Context verified with 'ISO Select PICC'
+2026-01-13 11:18:09 [INFO] Attempting authentication with default key...
+2026-01-13 11:18:09 [WARNING] Default key auth failed: Error 911C: Command Aborted (Tag stuck in NDEF mode? PICC selection failed)
+2026-01-13 11:18:09 [INFO] Attempting authentication with production key...
+2026-01-13 11:18:09 [ERROR] Production key auth failed: Error 911C: Command Aborted (Tag stuck in NDEF mode? PICC selection failed)
+2026-01-13 11:18:09 [ERROR] Initialization failed for IVI FC177102, UID 046F8FB21F1E90: SDM Config Failed: Authentication failed with both default and production keys: Error 911C: Command Aborted (Tag stuck in NDEF mode? PICC selection failed)
+2026-01-13 11:22:10 [INFO] Starting UNICA NFC Initializer
+2026-01-13 11:22:29 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 11:22:29 [INFO] Target Tag UID: 04718FB21F1E90
+2026-01-13 11:22:29 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 11:22:29 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 11:22:29 [INFO] Context verified with 'ISO Select PICC (Full)' using CLA 90
+2026-01-13 11:22:29 [INFO] Attempting authentication with default key...
+2026-01-13 11:22:29 [WARNING] Default key auth failed: Error 6D00: Instruction not supported (Check reader compatibility)
+2026-01-13 11:22:29 [INFO] Attempting authentication with production key...
+2026-01-13 11:22:30 [ERROR] Production key auth failed: Error 6D00: Instruction not supported (Check reader compatibility)
+2026-01-13 11:22:30 [ERROR] Initialization failed for IVI FC177102, UID 04718FB21F1E90: SDM Config Failed: Authentication failed with both default and production keys: Error 6D00: Instruction not supported (Check reader compatibility)
+2026-01-13 11:22:42 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 11:22:42 [INFO] Target Tag UID: 046F8FB21F1E90
+2026-01-13 11:22:42 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 11:22:42 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 11:22:42 [INFO] Context verified with 'ISO Select PICC (Full)' using CLA 90
+2026-01-13 11:22:42 [INFO] Attempting authentication with default key...
+2026-01-13 11:22:42 [WARNING] Default key auth failed: Error 6D00: Instruction not supported (Check reader compatibility)
+2026-01-13 11:22:42 [INFO] Attempting authentication with production key...
+2026-01-13 11:22:42 [ERROR] Production key auth failed: Error 6D00: Instruction not supported (Check reader compatibility)
+2026-01-13 11:22:42 [ERROR] Initialization failed for IVI FC177102, UID 046F8FB21F1E90: SDM Config Failed: Authentication failed with both default and production keys: Error 6D00: Instruction not supported (Check reader compatibility)
+2026-01-13 11:26:41 [INFO] Starting UNICA NFC Initializer
+2026-01-13 11:26:50 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 11:26:50 [INFO] Target Tag UID: 04718FB21F1E90
+2026-01-13 11:26:50 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 11:26:50 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 11:26:50 [INFO] Context verified with 'ISO Select PICC (Full)' using CLA 90
+2026-01-13 11:26:50 [INFO] Attempting authentication with default key...
+2026-01-13 11:26:50 [WARNING] Method Native AuthenticateAES returned 911C (Illegal Command/Aborted)
+2026-01-13 11:26:50 [WARNING] Method ISO Wrapped AuthenticateEV2First returned 6D00 (Instruction not supported)
+2026-01-13 11:26:50 [WARNING] Method ISO Wrapped AuthenticateAES returned 6D00 (Instruction not supported)
+2026-01-13 11:26:50 [WARNING] Default key auth failed: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 11:26:50 [INFO] Attempting authentication with production key...
+2026-01-13 11:26:50 [WARNING] Method Native AuthenticateAES returned 911C (Illegal Command/Aborted)
+2026-01-13 11:26:50 [WARNING] Method ISO Wrapped AuthenticateEV2First returned 6D00 (Instruction not supported)
+2026-01-13 11:26:50 [WARNING] Method ISO Wrapped AuthenticateAES returned 6D00 (Instruction not supported)
+2026-01-13 11:26:50 [ERROR] Production key auth failed: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 11:26:50 [ERROR] Initialization failed for IVI FC177102, UID 04718FB21F1E90: SDM Config Failed: Authentication failed with both default and production keys: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 11:27:00 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 11:27:00 [INFO] Target Tag UID: 046F8FB21F1E90
+2026-01-13 11:27:01 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 11:27:01 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 11:27:01 [INFO] Context verified with 'ISO Select PICC (Full)' using CLA 90
+2026-01-13 11:27:01 [INFO] Attempting authentication with default key...
+2026-01-13 11:27:01 [WARNING] Method Native AuthenticateAES returned 911C (Illegal Command/Aborted)
+2026-01-13 11:27:01 [WARNING] Method ISO Wrapped AuthenticateEV2First returned 6D00 (Instruction not supported)
+2026-01-13 11:27:01 [WARNING] Method ISO Wrapped AuthenticateAES returned 6D00 (Instruction not supported)
+2026-01-13 11:27:01 [WARNING] Default key auth failed: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 11:27:01 [INFO] Attempting authentication with production key...
+2026-01-13 11:27:01 [WARNING] Method Native AuthenticateAES returned 911C (Illegal Command/Aborted)
+2026-01-13 11:27:01 [WARNING] Method ISO Wrapped AuthenticateEV2First returned 6D00 (Instruction not supported)
+2026-01-13 11:27:01 [WARNING] Method ISO Wrapped AuthenticateAES returned 6D00 (Instruction not supported)
+2026-01-13 11:27:01 [ERROR] Production key auth failed: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 11:27:01 [ERROR] Initialization failed for IVI FC177102, UID 046F8FB21F1E90: SDM Config Failed: Authentication failed with both default and production keys: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 11:40:45 [INFO] Starting UNICA NFC Initializer
+2026-01-13 11:40:54 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 11:40:54 [INFO] Target Tag UID: 04718FB21F1E90
+2026-01-13 11:40:54 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 11:40:54 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 11:40:54 [INFO] Context verified with 'ISO Select PICC (Full)' using CLA 90
+2026-01-13 11:40:54 [INFO] Attempting authentication with default key...
+2026-01-13 11:40:54 [WARNING] Method ISO AuthenticateEV2First (No PCDcap2) returned 6D00 (Instruction not supported)
+2026-01-13 11:40:54 [WARNING] Method ISO AuthenticateEV2First (PCDcap2=0000) returned 6D00 (Instruction not supported)
+2026-01-13 11:40:54 [WARNING] Method Native AuthenticateAES returned 911C (Illegal Command/Aborted)
+2026-01-13 11:40:54 [WARNING] Method ISO Wrapped AuthenticateAES returned 6D00 (Instruction not supported)
+2026-01-13 11:40:54 [WARNING] Default key auth failed: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 11:40:54 [INFO] Attempting authentication with production key...
+2026-01-13 11:40:54 [WARNING] Method ISO AuthenticateEV2First (No PCDcap2) returned 6D00 (Instruction not supported)
+2026-01-13 11:40:54 [WARNING] Method ISO AuthenticateEV2First (PCDcap2=0000) returned 6D00 (Instruction not supported)
+2026-01-13 11:40:54 [WARNING] Method Native AuthenticateAES returned 911C (Illegal Command/Aborted)
+2026-01-13 11:40:54 [WARNING] Method ISO Wrapped AuthenticateAES returned 6D00 (Instruction not supported)
+2026-01-13 11:40:54 [ERROR] Production key auth failed: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 11:40:54 [ERROR] Initialization failed for IVI FC177102, UID 04718FB21F1E90: SDM Config Failed: Authentication failed with both default and production keys: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 11:41:11 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 11:41:11 [INFO] Target Tag UID: 046F8FB21F1E90
+2026-01-13 11:41:11 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 11:41:11 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 11:41:11 [INFO] Context verified with 'ISO Select PICC (Full)' using CLA 90
+2026-01-13 11:41:11 [INFO] Attempting authentication with default key...
+2026-01-13 11:41:11 [WARNING] Method ISO AuthenticateEV2First (No PCDcap2) returned 6D00 (Instruction not supported)
+2026-01-13 11:41:11 [WARNING] Method ISO AuthenticateEV2First (PCDcap2=0000) returned 6D00 (Instruction not supported)
+2026-01-13 11:41:11 [WARNING] Method Native AuthenticateAES returned 911C (Illegal Command/Aborted)
+2026-01-13 11:41:11 [WARNING] Method ISO Wrapped AuthenticateAES returned 6D00 (Instruction not supported)
+2026-01-13 11:41:11 [WARNING] Default key auth failed: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 11:41:11 [INFO] Attempting authentication with production key...
+2026-01-13 11:41:11 [WARNING] Method ISO AuthenticateEV2First (No PCDcap2) returned 6D00 (Instruction not supported)
+2026-01-13 11:41:11 [WARNING] Method ISO AuthenticateEV2First (PCDcap2=0000) returned 6D00 (Instruction not supported)
+2026-01-13 11:41:11 [WARNING] Method Native AuthenticateAES returned 911C (Illegal Command/Aborted)
+2026-01-13 11:41:11 [WARNING] Method ISO Wrapped AuthenticateAES returned 6D00 (Instruction not supported)
+2026-01-13 11:41:11 [ERROR] Production key auth failed: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 11:41:11 [ERROR] Initialization failed for IVI FC177102, UID 046F8FB21F1E90: SDM Config Failed: Authentication failed with both default and production keys: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 11:41:26 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 11:41:26 [INFO] Target Tag UID: 04708FB21F1E90
+2026-01-13 11:41:26 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 11:41:26 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 11:41:26 [INFO] Context verified with 'ISO Select PICC (Full)' using CLA 90
+2026-01-13 11:41:26 [INFO] Attempting authentication with default key...
+2026-01-13 11:41:26 [WARNING] Method ISO AuthenticateEV2First (No PCDcap2) returned 6D00 (Instruction not supported)
+2026-01-13 11:41:26 [WARNING] Method ISO AuthenticateEV2First (PCDcap2=0000) returned 6D00 (Instruction not supported)
+2026-01-13 11:41:26 [WARNING] Method Native AuthenticateAES returned 911C (Illegal Command/Aborted)
+2026-01-13 11:41:26 [WARNING] Method ISO Wrapped AuthenticateAES returned 6D00 (Instruction not supported)
+2026-01-13 11:41:26 [WARNING] Default key auth failed: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 11:41:26 [INFO] Attempting authentication with production key...
+2026-01-13 11:41:26 [WARNING] Method ISO AuthenticateEV2First (No PCDcap2) returned 6D00 (Instruction not supported)
+2026-01-13 11:41:26 [WARNING] Method ISO AuthenticateEV2First (PCDcap2=0000) returned 6D00 (Instruction not supported)
+2026-01-13 11:41:26 [WARNING] Method Native AuthenticateAES returned 911C (Illegal Command/Aborted)
+2026-01-13 11:41:26 [WARNING] Method ISO Wrapped AuthenticateAES returned 6D00 (Instruction not supported)
+2026-01-13 11:41:26 [ERROR] Production key auth failed: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 11:41:26 [ERROR] Initialization failed for IVI FC177102, UID 04708FB21F1E90: SDM Config Failed: Authentication failed with both default and production keys: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 11:45:56 [INFO] Starting UNICA NFC Initializer
+2026-01-13 11:46:03 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 11:46:03 [INFO] Target Tag UID: 04718FB21F1E90
+2026-01-13 11:46:03 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 11:46:03 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 11:46:03 [ERROR] Failed to verify DESFire context (stuck in ISO/NDEF)
+2026-01-13 11:46:03 [ERROR] Failed to select Application (AID 000000) during SDM config
+2026-01-13 11:46:03 [ERROR] Initialization failed for IVI FC177102, UID 04718FB21F1E90: SDM Config Failed: Failed to select Application (AID 000000)
+2026-01-13 11:46:10 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 11:46:10 [INFO] Target Tag UID: 04718FB21F1E90
+2026-01-13 11:46:10 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 11:46:10 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 11:46:10 [ERROR] Failed to verify DESFire context (stuck in ISO/NDEF)
+2026-01-13 11:46:10 [ERROR] Failed to select Application (AID 000000) during SDM config
+2026-01-13 11:46:10 [ERROR] Initialization failed for IVI FC177102, UID 04718FB21F1E90: SDM Config Failed: Failed to select Application (AID 000000)
+2026-01-13 11:46:13 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 11:46:13 [INFO] Target Tag UID: 04718FB21F1E90
+2026-01-13 11:46:13 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 11:46:13 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 11:46:14 [ERROR] Failed to verify DESFire context (stuck in ISO/NDEF)
+2026-01-13 11:46:14 [ERROR] Failed to select Application (AID 000000) during SDM config
+2026-01-13 11:46:14 [ERROR] Initialization failed for IVI FC177102, UID 04718FB21F1E90: SDM Config Failed: Failed to select Application (AID 000000)
+2026-01-13 11:46:19 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 11:46:19 [INFO] Target Tag UID: 04708FB21F1E90
+2026-01-13 11:46:19 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 11:46:19 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 11:46:19 [ERROR] Failed to verify DESFire context (stuck in ISO/NDEF)
+2026-01-13 11:46:19 [ERROR] Failed to select Application (AID 000000) during SDM config
+2026-01-13 11:46:19 [ERROR] Initialization failed for IVI FC177102, UID 04708FB21F1E90: SDM Config Failed: Failed to select Application (AID 000000)
+2026-01-13 11:46:22 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 11:46:22 [INFO] Target Tag UID: 04708FB21F1E90
+2026-01-13 11:46:23 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 11:46:23 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 11:46:23 [ERROR] Failed to verify DESFire context (stuck in ISO/NDEF)
+2026-01-13 11:46:23 [ERROR] Failed to select Application (AID 000000) during SDM config
+2026-01-13 11:46:23 [ERROR] Initialization failed for IVI FC177102, UID 04708FB21F1E90: SDM Config Failed: Failed to select Application (AID 000000)
+2026-01-13 11:46:29 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 11:46:29 [INFO] Target Tag UID: 046F8FB21F1E90
+2026-01-13 11:46:29 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 11:46:29 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 11:46:30 [ERROR] Failed to verify DESFire context (stuck in ISO/NDEF)
+2026-01-13 11:46:30 [ERROR] Failed to select Application (AID 000000) during SDM config
+2026-01-13 11:46:30 [ERROR] Initialization failed for IVI FC177102, UID 046F8FB21F1E90: SDM Config Failed: Failed to select Application (AID 000000)
+2026-01-13 11:46:34 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 11:46:34 [INFO] Target Tag UID: 046F8FB21F1E90
+2026-01-13 11:46:34 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 11:46:34 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 11:46:34 [ERROR] Failed to verify DESFire context (stuck in ISO/NDEF)
+2026-01-13 11:46:34 [ERROR] Failed to select Application (AID 000000) during SDM config
+2026-01-13 11:46:34 [ERROR] Initialization failed for IVI FC177102, UID 046F8FB21F1E90: SDM Config Failed: Failed to select Application (AID 000000)
+2026-01-13 11:50:47 [INFO] Starting UNICA NFC Initializer
+2026-01-13 11:50:53 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 11:50:53 [INFO] Target Tag UID: 04708FB21F1E90
+2026-01-13 11:50:53 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 11:50:53 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 11:50:53 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 11:50:53 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 11:50:53 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetApplicationIDs' (Status: 911C)
+2026-01-13 11:50:53 [INFO] Attempting authentication with default key...
+2026-01-13 11:50:53 [WARNING] Method Native AuthenticateEV2First (No PCDcap2) (Le=Yes) returned 917E
+2026-01-13 11:50:53 [WARNING] Method Native AuthenticateEV2First (No PCDcap2) (Le=No) returned 917E
+2026-01-13 11:50:53 [WARNING] Method Native AuthenticateEV2First (PCDcap2=0000) (Le=Yes) returned 917E
+2026-01-13 11:50:53 [WARNING] Method Native AuthenticateEV2First (PCDcap2=0000) (Le=No) returned 917E
+2026-01-13 11:50:53 [WARNING] Method Native AuthenticateAES (Le=Yes) returned 911C
+2026-01-13 11:50:53 [WARNING] Method ISO AuthenticateEV2First (No PCDcap2) (Le=Yes) returned 6D00
+2026-01-13 11:50:53 [WARNING] Method ISO AuthenticateEV2First (PCDcap2=0000) (Le=Yes) returned 6D00
+2026-01-13 11:50:53 [WARNING] Method ISO Wrapped AuthenticateAES (Le=Yes) returned 6D00
+2026-01-13 11:50:53 [WARNING] Default key auth failed: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 11:50:53 [INFO] Attempting authentication with production key...
+2026-01-13 11:50:53 [WARNING] Method Native AuthenticateEV2First (No PCDcap2) (Le=Yes) returned 917E
+2026-01-13 11:50:53 [WARNING] Method Native AuthenticateEV2First (No PCDcap2) (Le=No) returned 917E
+2026-01-13 11:50:53 [WARNING] Method Native AuthenticateEV2First (PCDcap2=0000) (Le=Yes) returned 917E
+2026-01-13 11:50:53 [WARNING] Method Native AuthenticateEV2First (PCDcap2=0000) (Le=No) returned 917E
+2026-01-13 11:50:53 [WARNING] Method Native AuthenticateAES (Le=Yes) returned 911C
+2026-01-13 11:50:53 [WARNING] Method ISO AuthenticateEV2First (No PCDcap2) (Le=Yes) returned 6D00
+2026-01-13 11:50:53 [WARNING] Method ISO AuthenticateEV2First (PCDcap2=0000) (Le=Yes) returned 6D00
+2026-01-13 11:50:53 [WARNING] Method ISO Wrapped AuthenticateAES (Le=Yes) returned 6D00
+2026-01-13 11:50:53 [ERROR] Production key auth failed: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 11:50:53 [ERROR] Initialization failed for IVI FC177102, UID 04708FB21F1E90: SDM Config Failed: Authentication failed with both default and production keys: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 11:50:59 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 11:50:59 [INFO] Target Tag UID: 04718FB21F1E90
+2026-01-13 11:50:59 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 11:50:59 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 11:50:59 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 11:50:59 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 11:50:59 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetApplicationIDs' (Status: 911C)
+2026-01-13 11:50:59 [INFO] Attempting authentication with default key...
+2026-01-13 11:50:59 [WARNING] Method Native AuthenticateEV2First (No PCDcap2) (Le=Yes) returned 917E
+2026-01-13 11:50:59 [WARNING] Method Native AuthenticateEV2First (No PCDcap2) (Le=No) returned 917E
+2026-01-13 11:50:59 [WARNING] Method Native AuthenticateEV2First (PCDcap2=0000) (Le=Yes) returned 917E
+2026-01-13 11:50:59 [WARNING] Method Native AuthenticateEV2First (PCDcap2=0000) (Le=No) returned 917E
+2026-01-13 11:50:59 [WARNING] Method Native AuthenticateAES (Le=Yes) returned 911C
+2026-01-13 11:50:59 [WARNING] Method ISO AuthenticateEV2First (No PCDcap2) (Le=Yes) returned 6D00
+2026-01-13 11:50:59 [WARNING] Method ISO AuthenticateEV2First (PCDcap2=0000) (Le=Yes) returned 6D00
+2026-01-13 11:50:59 [WARNING] Method ISO Wrapped AuthenticateAES (Le=Yes) returned 6D00
+2026-01-13 11:50:59 [WARNING] Default key auth failed: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 11:50:59 [INFO] Attempting authentication with production key...
+2026-01-13 11:50:59 [WARNING] Method Native AuthenticateEV2First (No PCDcap2) (Le=Yes) returned 917E
+2026-01-13 11:50:59 [WARNING] Method Native AuthenticateEV2First (No PCDcap2) (Le=No) returned 917E
+2026-01-13 11:50:59 [WARNING] Method Native AuthenticateEV2First (PCDcap2=0000) (Le=Yes) returned 917E
+2026-01-13 11:50:59 [WARNING] Method Native AuthenticateEV2First (PCDcap2=0000) (Le=No) returned 917E
+2026-01-13 11:50:59 [WARNING] Method Native AuthenticateAES (Le=Yes) returned 911C
+2026-01-13 11:50:59 [WARNING] Method ISO AuthenticateEV2First (No PCDcap2) (Le=Yes) returned 6D00
+2026-01-13 11:50:59 [WARNING] Method ISO AuthenticateEV2First (PCDcap2=0000) (Le=Yes) returned 6D00
+2026-01-13 11:50:59 [WARNING] Method ISO Wrapped AuthenticateAES (Le=Yes) returned 6D00
+2026-01-13 11:50:59 [ERROR] Production key auth failed: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 11:50:59 [ERROR] Initialization failed for IVI FC177102, UID 04718FB21F1E90: SDM Config Failed: Authentication failed with both default and production keys: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 11:51:08 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 11:51:08 [INFO] Target Tag UID: 046F8FB21F1E90
+2026-01-13 11:51:09 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 11:51:09 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 11:51:09 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 11:51:09 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 11:51:09 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetApplicationIDs' (Status: 911C)
+2026-01-13 11:51:09 [INFO] Attempting authentication with default key...
+2026-01-13 11:51:09 [WARNING] Method Native AuthenticateEV2First (No PCDcap2) (Le=Yes) returned 917E
+2026-01-13 11:51:09 [WARNING] Method Native AuthenticateEV2First (No PCDcap2) (Le=No) returned 917E
+2026-01-13 11:51:09 [WARNING] Method Native AuthenticateEV2First (PCDcap2=0000) (Le=Yes) returned 917E
+2026-01-13 11:51:09 [WARNING] Method Native AuthenticateEV2First (PCDcap2=0000) (Le=No) returned 917E
+2026-01-13 11:51:09 [WARNING] Method Native AuthenticateAES (Le=Yes) returned 911C
+2026-01-13 11:51:09 [WARNING] Method ISO AuthenticateEV2First (No PCDcap2) (Le=Yes) returned 6D00
+2026-01-13 11:51:09 [WARNING] Method ISO AuthenticateEV2First (PCDcap2=0000) (Le=Yes) returned 6D00
+2026-01-13 11:51:09 [WARNING] Method ISO Wrapped AuthenticateAES (Le=Yes) returned 6D00
+2026-01-13 11:51:09 [WARNING] Default key auth failed: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 11:51:09 [INFO] Attempting authentication with production key...
+2026-01-13 11:51:09 [WARNING] Method Native AuthenticateEV2First (No PCDcap2) (Le=Yes) returned 917E
+2026-01-13 11:51:09 [WARNING] Method Native AuthenticateEV2First (No PCDcap2) (Le=No) returned 917E
+2026-01-13 11:51:09 [WARNING] Method Native AuthenticateEV2First (PCDcap2=0000) (Le=Yes) returned 917E
+2026-01-13 11:51:09 [WARNING] Method Native AuthenticateEV2First (PCDcap2=0000) (Le=No) returned 917E
+2026-01-13 11:51:09 [WARNING] Method Native AuthenticateAES (Le=Yes) returned 911C
+2026-01-13 11:51:09 [WARNING] Method ISO AuthenticateEV2First (No PCDcap2) (Le=Yes) returned 6D00
+2026-01-13 11:51:09 [WARNING] Method ISO AuthenticateEV2First (PCDcap2=0000) (Le=Yes) returned 6D00
+2026-01-13 11:51:09 [WARNING] Method ISO Wrapped AuthenticateAES (Le=Yes) returned 6D00
+2026-01-13 11:51:09 [ERROR] Production key auth failed: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 11:51:09 [ERROR] Initialization failed for IVI FC177102, UID 046F8FB21F1E90: SDM Config Failed: Authentication failed with both default and production keys: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 11:56:40 [INFO] Starting UNICA NFC Initializer
+2026-01-13 11:56:49 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 11:56:49 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 11:56:49 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 11:56:49 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetApplicationIDs' (Status: 911C)
+2026-01-13 11:56:49 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 11:56:49 [INFO] Target Tag UID: 04708FB21F1E90
+2026-01-13 11:56:49 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 11:56:49 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 11:56:49 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 11:56:49 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetApplicationIDs' (Status: 911C)
+2026-01-13 11:56:49 [ERROR] Initialization failed for IVI FC177102, UID 04708FB21F1E90: Failed to select NDEF file
+2026-01-13 11:57:07 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 11:57:07 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 11:57:07 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 11:57:07 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetApplicationIDs' (Status: 911C)
+2026-01-13 11:57:07 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 11:57:07 [INFO] Target Tag UID: 04718FB21F1E90
+2026-01-13 11:57:07 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 11:57:07 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 11:57:07 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 11:57:07 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetApplicationIDs' (Status: 911C)
+2026-01-13 11:57:07 [ERROR] Initialization failed for IVI FC177102, UID 04718FB21F1E90: Failed to select NDEF file
+2026-01-13 11:59:05 [INFO] Starting UNICA NFC Initializer
+2026-01-13 11:59:11 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 11:59:12 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 11:59:12 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 11:59:12 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetApplicationIDs' (Status: 911C)
+2026-01-13 11:59:12 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 11:59:12 [INFO] Target Tag UID: 04718FB21F1E90
+2026-01-13 11:59:12 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 11:59:12 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 11:59:12 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 11:59:12 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetApplicationIDs' (Status: 911C)
+2026-01-13 11:59:12 [ERROR] Initialization failed for IVI FC177102, UID 04718FB21F1E90: Failed to select NDEF file
+2026-01-13 11:59:18 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 11:59:18 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 11:59:18 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 11:59:18 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetApplicationIDs' (Status: 911C)
+2026-01-13 11:59:18 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 11:59:18 [INFO] Target Tag UID: 04708FB21F1E90
+2026-01-13 11:59:18 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 11:59:18 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 11:59:18 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 11:59:18 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetApplicationIDs' (Status: 911C)
+2026-01-13 11:59:18 [ERROR] Initialization failed for IVI FC177102, UID 04708FB21F1E90: Failed to select NDEF file
+2026-01-13 12:01:55 [INFO] Starting UNICA NFC Initializer
+2026-01-13 12:02:01 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 12:02:01 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 12:02:01 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 12:02:01 [WARNING] Verifier 'GetApplicationIDs' returned DESFire status 911C, but not success/more-data. Continuing...
+2026-01-13 12:02:01 [INFO] Verifier 'GetVersion' returned 91AF
+2026-01-13 12:02:01 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetVersion' (Status: 91AF)
+2026-01-13 12:02:01 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 12:02:01 [INFO] Target Tag UID: 04718FB21F1E90
+2026-01-13 12:02:01 [INFO] NDEF URL written successfully. Proceeding to SDM configuration...
+2026-01-13 12:02:01 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 12:02:01 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 12:02:01 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 12:02:01 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 12:02:01 [WARNING] Verifier 'GetApplicationIDs' returned DESFire status 911C, but not success/more-data. Continuing...
+2026-01-13 12:02:01 [INFO] Verifier 'GetVersion' returned 91AF
+2026-01-13 12:02:01 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetVersion' (Status: 91AF)
+2026-01-13 12:02:01 [INFO] Attempting authentication with default key...
+2026-01-13 12:02:01 [WARNING] Method Native AuthEV2First (LenCap=0) (Le=Yes) returned 91CA
+2026-01-13 12:02:01 [WARNING] Method Native AuthEV2First (LenCap=0) (Le=No) returned 917E
+2026-01-13 12:02:01 [WARNING] Method Native AuthEV2First (No LenCap) (Le=Yes) returned 917E
+2026-01-13 12:02:01 [WARNING] Method Native AuthEV2First (No LenCap) (Le=No) returned 917E
+2026-01-13 12:02:01 [WARNING] Method Native AuthEV2First (PCDcap2=0000) (Le=Yes) returned 9140
+2026-01-13 12:02:01 [WARNING] Method Native AuthEV2First (PCDcap2=0000) (Le=No) returned 917E
+2026-01-13 12:02:01 [WARNING] Method Native AuthenticateAES (Le=Yes) returned 911C
+2026-01-13 12:02:01 [WARNING] Error 911C detected in Native AuthenticateAES. Re-selecting application context...
+2026-01-13 12:02:01 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 12:02:01 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 12:02:01 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 12:02:01 [WARNING] Verifier 'GetApplicationIDs' returned DESFire status 911C, but not success/more-data. Continuing...
+2026-01-13 12:02:01 [INFO] Verifier 'GetVersion' returned 91AF
+2026-01-13 12:02:01 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetVersion' (Status: 91AF)
+2026-01-13 12:02:01 [WARNING] Method ISO AuthEV2First (LenCap=0) (Le=Yes) returned 6D00
+2026-01-13 12:02:01 [WARNING] Method ISO AuthenticateAES (Le=Yes) returned 6D00
+2026-01-13 12:02:01 [WARNING] Default key auth failed: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 12:02:01 [INFO] Attempting authentication with production key...
+2026-01-13 12:02:01 [WARNING] Method Native AuthEV2First (LenCap=0) (Le=Yes) returned 9140
+2026-01-13 12:02:01 [WARNING] Method Native AuthEV2First (LenCap=0) (Le=No) returned 917E
+2026-01-13 12:02:01 [WARNING] Method Native AuthEV2First (No LenCap) (Le=Yes) returned 917E
+2026-01-13 12:02:01 [WARNING] Method Native AuthEV2First (No LenCap) (Le=No) returned 917E
+2026-01-13 12:02:01 [WARNING] Method Native AuthEV2First (PCDcap2=0000) (Le=Yes) returned 9140
+2026-01-13 12:02:01 [WARNING] Method Native AuthEV2First (PCDcap2=0000) (Le=No) returned 917E
+2026-01-13 12:02:01 [WARNING] Method Native AuthenticateAES (Le=Yes) returned 911C
+2026-01-13 12:02:01 [WARNING] Error 911C detected in Native AuthenticateAES. Re-selecting application context...
+2026-01-13 12:02:01 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 12:02:01 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 12:02:01 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 12:02:01 [WARNING] Verifier 'GetApplicationIDs' returned DESFire status 911C, but not success/more-data. Continuing...
+2026-01-13 12:02:01 [INFO] Verifier 'GetVersion' returned 91AF
+2026-01-13 12:02:01 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetVersion' (Status: 91AF)
+2026-01-13 12:02:01 [WARNING] Method ISO AuthEV2First (LenCap=0) (Le=Yes) returned 6D00
+2026-01-13 12:02:01 [WARNING] Method ISO AuthenticateAES (Le=Yes) returned 6D00
+2026-01-13 12:02:01 [ERROR] Production key auth failed: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 12:02:01 [ERROR] Initialization failed for IVI FC177102, UID 04718FB21F1E90: SDM Config Failed: Authentication failed with both default and production keys: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 12:02:10 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 12:02:11 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 12:02:11 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 12:02:11 [WARNING] Verifier 'GetApplicationIDs' returned DESFire status 911C, but not success/more-data. Continuing...
+2026-01-13 12:02:11 [INFO] Verifier 'GetVersion' returned 91AF
+2026-01-13 12:02:11 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetVersion' (Status: 91AF)
+2026-01-13 12:02:11 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 12:02:11 [INFO] Target Tag UID: 04708FB21F1E90
+2026-01-13 12:02:11 [INFO] NDEF URL written successfully. Proceeding to SDM configuration...
+2026-01-13 12:02:11 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 12:02:11 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 12:02:11 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 12:02:11 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 12:02:11 [WARNING] Verifier 'GetApplicationIDs' returned DESFire status 911C, but not success/more-data. Continuing...
+2026-01-13 12:02:11 [INFO] Verifier 'GetVersion' returned 91AF
+2026-01-13 12:02:11 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetVersion' (Status: 91AF)
+2026-01-13 12:02:11 [INFO] Attempting authentication with default key...
+2026-01-13 12:02:11 [WARNING] Method Native AuthEV2First (LenCap=0) (Le=Yes) returned 91CA
+2026-01-13 12:02:11 [WARNING] Method Native AuthEV2First (LenCap=0) (Le=No) returned 917E
+2026-01-13 12:02:11 [WARNING] Method Native AuthEV2First (No LenCap) (Le=Yes) returned 917E
+2026-01-13 12:02:11 [WARNING] Method Native AuthEV2First (No LenCap) (Le=No) returned 917E
+2026-01-13 12:02:11 [WARNING] Method Native AuthEV2First (PCDcap2=0000) (Le=Yes) returned 9140
+2026-01-13 12:02:11 [WARNING] Method Native AuthEV2First (PCDcap2=0000) (Le=No) returned 917E
+2026-01-13 12:02:11 [WARNING] Method Native AuthenticateAES (Le=Yes) returned 911C
+2026-01-13 12:02:11 [WARNING] Error 911C detected in Native AuthenticateAES. Re-selecting application context...
+2026-01-13 12:02:11 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 12:02:11 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 12:02:11 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 12:02:11 [WARNING] Verifier 'GetApplicationIDs' returned DESFire status 911C, but not success/more-data. Continuing...
+2026-01-13 12:02:11 [INFO] Verifier 'GetVersion' returned 91AF
+2026-01-13 12:02:11 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetVersion' (Status: 91AF)
+2026-01-13 12:02:11 [WARNING] Method ISO AuthEV2First (LenCap=0) (Le=Yes) returned 6D00
+2026-01-13 12:02:11 [WARNING] Method ISO AuthenticateAES (Le=Yes) returned 6D00
+2026-01-13 12:02:11 [WARNING] Default key auth failed: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 12:02:11 [INFO] Attempting authentication with production key...
+2026-01-13 12:02:11 [WARNING] Method Native AuthEV2First (LenCap=0) (Le=Yes) returned 9140
+2026-01-13 12:02:11 [WARNING] Method Native AuthEV2First (LenCap=0) (Le=No) returned 917E
+2026-01-13 12:02:11 [WARNING] Method Native AuthEV2First (No LenCap) (Le=Yes) returned 917E
+2026-01-13 12:02:11 [WARNING] Method Native AuthEV2First (No LenCap) (Le=No) returned 917E
+2026-01-13 12:02:11 [WARNING] Method Native AuthEV2First (PCDcap2=0000) (Le=Yes) returned 9140
+2026-01-13 12:02:11 [WARNING] Method Native AuthEV2First (PCDcap2=0000) (Le=No) returned 917E
+2026-01-13 12:02:11 [WARNING] Method Native AuthenticateAES (Le=Yes) returned 911C
+2026-01-13 12:02:11 [WARNING] Error 911C detected in Native AuthenticateAES. Re-selecting application context...
+2026-01-13 12:02:11 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 12:02:11 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 12:02:11 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 12:02:11 [WARNING] Verifier 'GetApplicationIDs' returned DESFire status 911C, but not success/more-data. Continuing...
+2026-01-13 12:02:11 [INFO] Verifier 'GetVersion' returned 91AF
+2026-01-13 12:02:11 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetVersion' (Status: 91AF)
+2026-01-13 12:02:11 [WARNING] Method ISO AuthEV2First (LenCap=0) (Le=Yes) returned 6D00
+2026-01-13 12:02:11 [WARNING] Method ISO AuthenticateAES (Le=Yes) returned 6D00
+2026-01-13 12:02:11 [ERROR] Production key auth failed: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 12:02:11 [ERROR] Initialization failed for IVI FC177102, UID 04708FB21F1E90: SDM Config Failed: Authentication failed with both default and production keys: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 12:14:30 [INFO] Starting UNICA NFC Initializer
+2026-01-13 12:14:40 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 12:14:40 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 12:14:40 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 12:14:40 [WARNING] Verifier 'GetApplicationIDs' returned DESFire status 911C, but not success/more-data. Continuing...
+2026-01-13 12:14:40 [INFO] Verifier 'GetVersion' returned 91AF
+2026-01-13 12:14:40 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetVersion' (Status: 91AF)
+2026-01-13 12:14:40 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 12:14:40 [INFO] Target Tag UID: 04718FB21F1E90
+2026-01-13 12:14:41 [INFO] NDEF URL written successfully. Proceeding to SDM configuration...
+2026-01-13 12:14:41 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 12:14:41 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 12:14:41 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 12:14:41 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 12:14:41 [WARNING] Verifier 'GetApplicationIDs' returned DESFire status 911C, but not success/more-data. Continuing...
+2026-01-13 12:14:41 [INFO] Verifier 'GetVersion' returned 91AF
+2026-01-13 12:14:41 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetVersion' (Status: 91AF)
+2026-01-13 12:14:41 [INFO] Attempting authentication with default key...
+2026-01-13 12:14:41 [WARNING] Method Native AuthEV2First (LenCap=0) (Le=Yes) returned 91CA
+2026-01-13 12:14:41 [WARNING] Method Native AuthEV2First (LenCap=0) (Le=No) returned 917E
+2026-01-13 12:14:41 [WARNING] Method Native AuthEV2First (No LenCap) (Le=Yes) returned 917E
+2026-01-13 12:14:41 [WARNING] Method Native AuthEV2First (No LenCap) (Le=No) returned 917E
+2026-01-13 12:14:41 [WARNING] Method Native AuthEV2First (PCDcap2=0000) (Le=Yes) returned 9140
+2026-01-13 12:14:41 [WARNING] Method Native AuthEV2First (PCDcap2=0000) (Le=No) returned 917E
+2026-01-13 12:14:41 [WARNING] Method Native AuthenticateAES (Le=Yes) returned 911C
+2026-01-13 12:14:41 [WARNING] Error 911C detected in Native AuthenticateAES. Re-selecting application context...
+2026-01-13 12:14:41 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 12:14:41 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 12:14:41 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 12:14:41 [WARNING] Verifier 'GetApplicationIDs' returned DESFire status 911C, but not success/more-data. Continuing...
+2026-01-13 12:14:41 [INFO] Verifier 'GetVersion' returned 91AF
+2026-01-13 12:14:41 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetVersion' (Status: 91AF)
+2026-01-13 12:14:41 [WARNING] Method ISO AuthEV2First (LenCap=0) (Le=Yes) returned 6D00
+2026-01-13 12:14:41 [WARNING] Method ISO AuthenticateAES (Le=Yes) returned 6D00
+2026-01-13 12:14:41 [WARNING] Default key auth failed: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 12:14:41 [INFO] Attempting authentication with production key...
+2026-01-13 12:14:41 [WARNING] Method Native AuthEV2First (LenCap=0) (Le=Yes) returned 9140
+2026-01-13 12:14:41 [WARNING] Method Native AuthEV2First (LenCap=0) (Le=No) returned 917E
+2026-01-13 12:14:41 [WARNING] Method Native AuthEV2First (No LenCap) (Le=Yes) returned 917E
+2026-01-13 12:14:41 [WARNING] Method Native AuthEV2First (No LenCap) (Le=No) returned 917E
+2026-01-13 12:14:41 [WARNING] Method Native AuthEV2First (PCDcap2=0000) (Le=Yes) returned 9140
+2026-01-13 12:14:41 [WARNING] Method Native AuthEV2First (PCDcap2=0000) (Le=No) returned 917E
+2026-01-13 12:14:41 [WARNING] Method Native AuthenticateAES (Le=Yes) returned 911C
+2026-01-13 12:14:41 [WARNING] Error 911C detected in Native AuthenticateAES. Re-selecting application context...
+2026-01-13 12:14:41 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 12:14:41 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 12:14:41 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 12:14:41 [WARNING] Verifier 'GetApplicationIDs' returned DESFire status 911C, but not success/more-data. Continuing...
+2026-01-13 12:14:41 [INFO] Verifier 'GetVersion' returned 91AF
+2026-01-13 12:14:41 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetVersion' (Status: 91AF)
+2026-01-13 12:14:41 [WARNING] Method ISO AuthEV2First (LenCap=0) (Le=Yes) returned 6D00
+2026-01-13 12:14:41 [WARNING] Method ISO AuthenticateAES (Le=Yes) returned 6D00
+2026-01-13 12:14:41 [ERROR] Production key auth failed: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 12:14:41 [ERROR] Initialization failed for IVI FC177102, UID 04718FB21F1E90: SDM Config Failed: Authentication failed with both default and production keys: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 12:14:49 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 12:14:49 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 12:14:49 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 12:14:49 [WARNING] Verifier 'GetApplicationIDs' returned DESFire status 911C, but not success/more-data. Continuing...
+2026-01-13 12:14:49 [INFO] Verifier 'GetVersion' returned 91AF
+2026-01-13 12:14:49 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetVersion' (Status: 91AF)
+2026-01-13 12:14:49 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 12:14:49 [INFO] Target Tag UID: 04708FB21F1E90
+2026-01-13 12:14:49 [INFO] NDEF URL written successfully. Proceeding to SDM configuration...
+2026-01-13 12:14:49 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 12:14:49 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 12:14:49 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 12:14:49 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 12:14:49 [WARNING] Verifier 'GetApplicationIDs' returned DESFire status 911C, but not success/more-data. Continuing...
+2026-01-13 12:14:49 [INFO] Verifier 'GetVersion' returned 91AF
+2026-01-13 12:14:49 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetVersion' (Status: 91AF)
+2026-01-13 12:14:49 [INFO] Attempting authentication with default key...
+2026-01-13 12:14:49 [WARNING] Method Native AuthEV2First (LenCap=0) (Le=Yes) returned 91CA
+2026-01-13 12:14:49 [WARNING] Method Native AuthEV2First (LenCap=0) (Le=No) returned 917E
+2026-01-13 12:14:49 [WARNING] Method Native AuthEV2First (No LenCap) (Le=Yes) returned 917E
+2026-01-13 12:14:49 [WARNING] Method Native AuthEV2First (No LenCap) (Le=No) returned 917E
+2026-01-13 12:14:49 [WARNING] Method Native AuthEV2First (PCDcap2=0000) (Le=Yes) returned 9140
+2026-01-13 12:14:49 [WARNING] Method Native AuthEV2First (PCDcap2=0000) (Le=No) returned 917E
+2026-01-13 12:14:49 [WARNING] Method Native AuthenticateAES (Le=Yes) returned 911C
+2026-01-13 12:14:49 [WARNING] Error 911C detected in Native AuthenticateAES. Re-selecting application context...
+2026-01-13 12:14:49 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 12:14:49 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 12:14:49 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 12:14:49 [WARNING] Verifier 'GetApplicationIDs' returned DESFire status 911C, but not success/more-data. Continuing...
+2026-01-13 12:14:49 [INFO] Verifier 'GetVersion' returned 91AF
+2026-01-13 12:14:49 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetVersion' (Status: 91AF)
+2026-01-13 12:14:49 [WARNING] Method ISO AuthEV2First (LenCap=0) (Le=Yes) returned 6D00
+2026-01-13 12:14:49 [WARNING] Method ISO AuthenticateAES (Le=Yes) returned 6D00
+2026-01-13 12:14:49 [WARNING] Default key auth failed: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 12:14:49 [INFO] Attempting authentication with production key...
+2026-01-13 12:14:49 [WARNING] Method Native AuthEV2First (LenCap=0) (Le=Yes) returned 9140
+2026-01-13 12:14:49 [WARNING] Method Native AuthEV2First (LenCap=0) (Le=No) returned 917E
+2026-01-13 12:14:49 [WARNING] Method Native AuthEV2First (No LenCap) (Le=Yes) returned 917E
+2026-01-13 12:14:49 [WARNING] Method Native AuthEV2First (No LenCap) (Le=No) returned 917E
+2026-01-13 12:14:49 [WARNING] Method Native AuthEV2First (PCDcap2=0000) (Le=Yes) returned 9140
+2026-01-13 12:14:49 [WARNING] Method Native AuthEV2First (PCDcap2=0000) (Le=No) returned 917E
+2026-01-13 12:14:49 [WARNING] Method Native AuthenticateAES (Le=Yes) returned 911C
+2026-01-13 12:14:49 [WARNING] Error 911C detected in Native AuthenticateAES. Re-selecting application context...
+2026-01-13 12:14:49 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 12:14:49 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 12:14:49 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 12:14:49 [WARNING] Verifier 'GetApplicationIDs' returned DESFire status 911C, but not success/more-data. Continuing...
+2026-01-13 12:14:49 [INFO] Verifier 'GetVersion' returned 91AF
+2026-01-13 12:14:49 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetVersion' (Status: 91AF)
+2026-01-13 12:14:49 [WARNING] Method ISO AuthEV2First (LenCap=0) (Le=Yes) returned 6D00
+2026-01-13 12:14:49 [WARNING] Method ISO AuthenticateAES (Le=Yes) returned 6D00
+2026-01-13 12:14:49 [ERROR] Production key auth failed: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 12:14:49 [ERROR] Initialization failed for IVI FC177102, UID 04708FB21F1E90: SDM Config Failed: Authentication failed with both default and production keys: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 12:17:09 [INFO] Starting UNICA NFC Initializer
+2026-01-13 12:17:15 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 12:17:15 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 12:17:15 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 12:17:15 [WARNING] Verifier 'GetApplicationIDs' returned DESFire status 911C, but not success/more-data. Continuing...
+2026-01-13 12:17:15 [INFO] Verifier 'GetVersion' returned 91AF
+2026-01-13 12:17:15 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetVersion' (Status: 91AF)
+2026-01-13 12:17:15 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 12:17:15 [INFO] Target Tag UID: 04718FB21F1E90
+2026-01-13 12:17:15 [INFO] NDEF URL written successfully. Proceeding to SDM configuration...
+2026-01-13 12:17:16 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 12:17:16 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 12:17:16 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 12:17:16 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 12:17:16 [WARNING] Verifier 'GetApplicationIDs' returned DESFire status 911C, but not success/more-data. Continuing...
+2026-01-13 12:17:16 [INFO] Verifier 'GetVersion' returned 91AF
+2026-01-13 12:17:16 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetVersion' (Status: 91AF)
+2026-01-13 12:17:16 [INFO] Attempting authentication with default key...
+2026-01-13 12:17:16 [WARNING] Method Native AuthEV2First (LenCap=0) (Le=Yes) returned 91CA
+2026-01-13 12:17:16 [WARNING] Method Native AuthEV2First (LenCap=0) (Le=No) returned 917E
+2026-01-13 12:17:16 [WARNING] Method Native AuthEV2First (No LenCap) (Le=Yes) returned 917E
+2026-01-13 12:17:16 [WARNING] Method Native AuthEV2First (No LenCap) (Le=No) returned 917E
+2026-01-13 12:17:16 [WARNING] Method Native AuthEV2First (PCDcap2=0000) (Le=Yes) returned 9140
+2026-01-13 12:17:16 [WARNING] Method Native AuthEV2First (PCDcap2=0000) (Le=No) returned 917E
+2026-01-13 12:17:16 [WARNING] Method Native AuthenticateAES (Le=Yes) returned 911C
+2026-01-13 12:17:16 [WARNING] Error 911C detected in Native AuthenticateAES. Re-selecting application context...
+2026-01-13 12:17:16 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 12:17:16 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 12:17:16 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 12:17:16 [WARNING] Verifier 'GetApplicationIDs' returned DESFire status 911C, but not success/more-data. Continuing...
+2026-01-13 12:17:16 [INFO] Verifier 'GetVersion' returned 91AF
+2026-01-13 12:17:16 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetVersion' (Status: 91AF)
+2026-01-13 12:17:16 [WARNING] Method ISO AuthEV2First (LenCap=0) (Le=Yes) returned 6D00
+2026-01-13 12:17:16 [WARNING] Method ISO AuthenticateAES (Le=Yes) returned 6D00
+2026-01-13 12:17:16 [WARNING] Default key auth failed: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 12:17:16 [INFO] Attempting authentication with production key...
+2026-01-13 12:17:16 [WARNING] Method Native AuthEV2First (LenCap=0) (Le=Yes) returned 9140
+2026-01-13 12:17:16 [WARNING] Method Native AuthEV2First (LenCap=0) (Le=No) returned 917E
+2026-01-13 12:17:16 [WARNING] Method Native AuthEV2First (No LenCap) (Le=Yes) returned 917E
+2026-01-13 12:17:16 [WARNING] Method Native AuthEV2First (No LenCap) (Le=No) returned 917E
+2026-01-13 12:17:16 [WARNING] Method Native AuthEV2First (PCDcap2=0000) (Le=Yes) returned 9140
+2026-01-13 12:17:16 [WARNING] Method Native AuthEV2First (PCDcap2=0000) (Le=No) returned 917E
+2026-01-13 12:17:16 [WARNING] Method Native AuthenticateAES (Le=Yes) returned 911C
+2026-01-13 12:17:16 [WARNING] Error 911C detected in Native AuthenticateAES. Re-selecting application context...
+2026-01-13 12:17:16 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 12:17:16 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 12:17:16 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 12:17:16 [WARNING] Verifier 'GetApplicationIDs' returned DESFire status 911C, but not success/more-data. Continuing...
+2026-01-13 12:17:16 [INFO] Verifier 'GetVersion' returned 91AF
+2026-01-13 12:17:16 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetVersion' (Status: 91AF)
+2026-01-13 12:17:16 [WARNING] Method ISO AuthEV2First (LenCap=0) (Le=Yes) returned 6D00
+2026-01-13 12:17:16 [WARNING] Method ISO AuthenticateAES (Le=Yes) returned 6D00
+2026-01-13 12:17:16 [ERROR] Production key auth failed: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 12:17:16 [ERROR] Initialization failed for IVI FC177102, UID 04718FB21F1E90: SDM Config Failed: Authentication failed with both default and production keys: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 12:17:21 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 12:17:21 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 12:17:21 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 12:17:21 [WARNING] Verifier 'GetApplicationIDs' returned DESFire status 911C, but not success/more-data. Continuing...
+2026-01-13 12:17:21 [INFO] Verifier 'GetVersion' returned 91AF
+2026-01-13 12:17:21 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetVersion' (Status: 91AF)
+2026-01-13 12:17:21 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 12:17:21 [INFO] Target Tag UID: 04708FB21F1E90
+2026-01-13 12:17:21 [INFO] NDEF URL written successfully. Proceeding to SDM configuration...
+2026-01-13 12:17:21 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 12:17:21 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 12:17:21 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 12:17:21 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 12:17:21 [WARNING] Verifier 'GetApplicationIDs' returned DESFire status 911C, but not success/more-data. Continuing...
+2026-01-13 12:17:21 [INFO] Verifier 'GetVersion' returned 91AF
+2026-01-13 12:17:21 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetVersion' (Status: 91AF)
+2026-01-13 12:17:21 [INFO] Attempting authentication with default key...
+2026-01-13 12:17:21 [WARNING] Method Native AuthEV2First (LenCap=0) (Le=Yes) returned 91CA
+2026-01-13 12:17:21 [WARNING] Method Native AuthEV2First (LenCap=0) (Le=No) returned 917E
+2026-01-13 12:17:21 [WARNING] Method Native AuthEV2First (No LenCap) (Le=Yes) returned 917E
+2026-01-13 12:17:21 [WARNING] Method Native AuthEV2First (No LenCap) (Le=No) returned 917E
+2026-01-13 12:17:21 [WARNING] Method Native AuthEV2First (PCDcap2=0000) (Le=Yes) returned 9140
+2026-01-13 12:17:21 [WARNING] Method Native AuthEV2First (PCDcap2=0000) (Le=No) returned 917E
+2026-01-13 12:17:21 [WARNING] Method Native AuthenticateAES (Le=Yes) returned 911C
+2026-01-13 12:17:21 [WARNING] Error 911C detected in Native AuthenticateAES. Re-selecting application context...
+2026-01-13 12:17:21 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 12:17:21 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 12:17:21 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 12:17:21 [WARNING] Verifier 'GetApplicationIDs' returned DESFire status 911C, but not success/more-data. Continuing...
+2026-01-13 12:17:21 [INFO] Verifier 'GetVersion' returned 91AF
+2026-01-13 12:17:21 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetVersion' (Status: 91AF)
+2026-01-13 12:17:21 [WARNING] Method ISO AuthEV2First (LenCap=0) (Le=Yes) returned 6D00
+2026-01-13 12:17:21 [WARNING] Method ISO AuthenticateAES (Le=Yes) returned 6D00
+2026-01-13 12:17:21 [WARNING] Default key auth failed: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 12:17:21 [INFO] Attempting authentication with production key...
+2026-01-13 12:17:21 [WARNING] Method Native AuthEV2First (LenCap=0) (Le=Yes) returned 9140
+2026-01-13 12:17:21 [WARNING] Method Native AuthEV2First (LenCap=0) (Le=No) returned 917E
+2026-01-13 12:17:21 [WARNING] Method Native AuthEV2First (No LenCap) (Le=Yes) returned 917E
+2026-01-13 12:17:21 [WARNING] Method Native AuthEV2First (No LenCap) (Le=No) returned 917E
+2026-01-13 12:17:21 [WARNING] Method Native AuthEV2First (PCDcap2=0000) (Le=Yes) returned 9140
+2026-01-13 12:17:21 [WARNING] Method Native AuthEV2First (PCDcap2=0000) (Le=No) returned 917E
+2026-01-13 12:17:21 [WARNING] Method Native AuthenticateAES (Le=Yes) returned 911C
+2026-01-13 12:17:21 [WARNING] Error 911C detected in Native AuthenticateAES. Re-selecting application context...
+2026-01-13 12:17:21 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 12:17:22 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 12:17:22 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 12:17:22 [WARNING] Verifier 'GetApplicationIDs' returned DESFire status 911C, but not success/more-data. Continuing...
+2026-01-13 12:17:22 [INFO] Verifier 'GetVersion' returned 91AF
+2026-01-13 12:17:22 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetVersion' (Status: 91AF)
+2026-01-13 12:17:22 [WARNING] Method ISO AuthEV2First (LenCap=0) (Le=Yes) returned 6D00
+2026-01-13 12:17:22 [WARNING] Method ISO AuthenticateAES (Le=Yes) returned 6D00
+2026-01-13 12:17:22 [ERROR] Production key auth failed: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 12:17:22 [ERROR] Initialization failed for IVI FC177102, UID 04708FB21F1E90: SDM Config Failed: Authentication failed with both default and production keys: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 12:26:49 [INFO] Starting UNICA NFC Initializer
+2026-01-13 12:27:13 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 12:27:13 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 12:27:13 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 12:27:13 [WARNING] Verifier 'GetApplicationIDs' returned DESFire status 911C, but not success/more-data. Continuing...
+2026-01-13 12:27:13 [INFO] Verifier 'GetVersion' returned 91AF
+2026-01-13 12:27:13 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetVersion' (Status: 91AF)
+2026-01-13 12:27:13 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 12:27:13 [INFO] Target Tag UID: 04708FB21F1E90
+2026-01-13 12:27:13 [INFO] NDEF URL written successfully. Proceeding to SDM configuration...
+2026-01-13 12:27:13 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 12:27:13 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 12:27:13 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 12:27:13 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 12:27:13 [WARNING] Verifier 'GetApplicationIDs' returned DESFire status 911C, but not success/more-data. Continuing...
+2026-01-13 12:27:13 [INFO] Verifier 'GetVersion' returned 91AF
+2026-01-13 12:27:13 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetVersion' (Status: 91AF)
+2026-01-13 12:27:13 [INFO] Attempting authentication with default key...
+2026-01-13 12:27:13 [WARNING] Method Native AuthEV2First (PCDcap2=0000) (Le=Yes) returned 91CA
+2026-01-13 12:27:13 [WARNING] Method Native AuthEV2First (PCDcap2=0000) (Le=No) returned 917E
+2026-01-13 12:27:13 [WARNING] Method Native AuthEV2First (LenCap=0) (Le=Yes) returned 9140
+2026-01-13 12:27:13 [WARNING] Method Native AuthEV2First (LenCap=0) (Le=No) returned 917E
+2026-01-13 12:27:13 [WARNING] Method Native AuthEV2First (No LenCap) (Le=Yes) returned 917E
+2026-01-13 12:27:13 [WARNING] Method Native AuthEV2First (No LenCap) (Le=No) returned 917E
+2026-01-13 12:27:13 [WARNING] Method Native AuthenticateAES (Le=Yes) returned 911C
+2026-01-13 12:27:13 [WARNING] Error 911C detected in Native AuthenticateAES. Re-selecting application context...
+2026-01-13 12:27:13 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 12:27:13 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 12:27:13 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 12:27:13 [WARNING] Verifier 'GetApplicationIDs' returned DESFire status 911C, but not success/more-data. Continuing...
+2026-01-13 12:27:13 [INFO] Verifier 'GetVersion' returned 91AF
+2026-01-13 12:27:13 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetVersion' (Status: 91AF)
+2026-01-13 12:27:13 [WARNING] Method Escape AuthEV2First (Le=Yes) returned 6900
+2026-01-13 12:27:13 [WARNING] Method Escape AuthEV2First (Le=No) returned 6900
+2026-01-13 12:27:13 [WARNING] Method ISO AuthEV2First (PCDcap2=0000) (Le=Yes) returned 6D00
+2026-01-13 12:27:13 [WARNING] Method ISO AuthenticateAES (Le=Yes) returned 6D00
+2026-01-13 12:27:13 [WARNING] Default key auth failed: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 12:27:13 [INFO] Attempting authentication with production key...
+2026-01-13 12:27:13 [WARNING] Method Native AuthEV2First (PCDcap2=0000) (Le=Yes) returned 917E
+2026-01-13 12:27:13 [WARNING] Method Native AuthEV2First (PCDcap2=0000) (Le=No) returned 917E
+2026-01-13 12:27:13 [WARNING] Method Native AuthEV2First (LenCap=0) (Le=Yes) returned 9140
+2026-01-13 12:27:13 [WARNING] Method Native AuthEV2First (LenCap=0) (Le=No) returned 917E
+2026-01-13 12:27:13 [WARNING] Method Native AuthEV2First (No LenCap) (Le=Yes) returned 917E
+2026-01-13 12:27:13 [WARNING] Method Native AuthEV2First (No LenCap) (Le=No) returned 917E
+2026-01-13 12:27:13 [WARNING] Method Native AuthenticateAES (Le=Yes) returned 911C
+2026-01-13 12:27:13 [WARNING] Error 911C detected in Native AuthenticateAES. Re-selecting application context...
+2026-01-13 12:27:13 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 12:27:13 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 12:27:13 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 12:27:13 [WARNING] Verifier 'GetApplicationIDs' returned DESFire status 911C, but not success/more-data. Continuing...
+2026-01-13 12:27:13 [INFO] Verifier 'GetVersion' returned 91AF
+2026-01-13 12:27:13 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetVersion' (Status: 91AF)
+2026-01-13 12:27:13 [WARNING] Method Escape AuthEV2First (Le=Yes) returned 6900
+2026-01-13 12:27:13 [WARNING] Method Escape AuthEV2First (Le=No) returned 6900
+2026-01-13 12:27:13 [WARNING] Method ISO AuthEV2First (PCDcap2=0000) (Le=Yes) returned 6D00
+2026-01-13 12:27:13 [WARNING] Method ISO AuthenticateAES (Le=Yes) returned 6D00
+2026-01-13 12:27:13 [ERROR] Production key auth failed: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 12:27:13 [ERROR] Initialization failed for IVI FC177102, UID 04708FB21F1E90: SDM Config Failed: Authentication failed with both default and production keys: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 12:27:26 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 12:27:26 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 12:27:26 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 12:27:26 [WARNING] Verifier 'GetApplicationIDs' returned DESFire status 911C, but not success/more-data. Continuing...
+2026-01-13 12:27:26 [INFO] Verifier 'GetVersion' returned 91AF
+2026-01-13 12:27:26 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetVersion' (Status: 91AF)
+2026-01-13 12:27:26 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 12:27:26 [INFO] Target Tag UID: 046F8FB21F1E90
+2026-01-13 12:27:27 [INFO] NDEF URL written successfully. Proceeding to SDM configuration...
+2026-01-13 12:27:27 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 12:27:27 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 12:27:27 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 12:27:27 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 12:27:27 [WARNING] Verifier 'GetApplicationIDs' returned DESFire status 911C, but not success/more-data. Continuing...
+2026-01-13 12:27:27 [INFO] Verifier 'GetVersion' returned 91AF
+2026-01-13 12:27:27 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetVersion' (Status: 91AF)
+2026-01-13 12:27:27 [INFO] Attempting authentication with default key...
+2026-01-13 12:27:27 [WARNING] Method Native AuthEV2First (PCDcap2=0000) (Le=Yes) returned 91CA
+2026-01-13 12:27:27 [WARNING] Method Native AuthEV2First (PCDcap2=0000) (Le=No) returned 917E
+2026-01-13 12:27:27 [WARNING] Method Native AuthEV2First (LenCap=0) (Le=Yes) returned 9140
+2026-01-13 12:27:27 [WARNING] Method Native AuthEV2First (LenCap=0) (Le=No) returned 917E
+2026-01-13 12:27:27 [WARNING] Method Native AuthEV2First (No LenCap) (Le=Yes) returned 917E
+2026-01-13 12:27:27 [WARNING] Method Native AuthEV2First (No LenCap) (Le=No) returned 917E
+2026-01-13 12:27:27 [WARNING] Method Native AuthenticateAES (Le=Yes) returned 911C
+2026-01-13 12:27:27 [WARNING] Error 911C detected in Native AuthenticateAES. Re-selecting application context...
+2026-01-13 12:27:27 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 12:27:27 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 12:27:27 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 12:27:27 [WARNING] Verifier 'GetApplicationIDs' returned DESFire status 911C, but not success/more-data. Continuing...
+2026-01-13 12:27:27 [INFO] Verifier 'GetVersion' returned 91AF
+2026-01-13 12:27:27 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetVersion' (Status: 91AF)
+2026-01-13 12:27:27 [WARNING] Method Escape AuthEV2First (Le=Yes) returned 6900
+2026-01-13 12:27:27 [WARNING] Method Escape AuthEV2First (Le=No) returned 6900
+2026-01-13 12:27:27 [WARNING] Method ISO AuthEV2First (PCDcap2=0000) (Le=Yes) returned 6D00
+2026-01-13 12:27:27 [WARNING] Method ISO AuthenticateAES (Le=Yes) returned 6D00
+2026-01-13 12:27:27 [WARNING] Default key auth failed: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 12:27:27 [INFO] Attempting authentication with production key...
+2026-01-13 12:27:27 [WARNING] Method Native AuthEV2First (PCDcap2=0000) (Le=Yes) returned 917E
+2026-01-13 12:27:27 [WARNING] Method Native AuthEV2First (PCDcap2=0000) (Le=No) returned 917E
+2026-01-13 12:27:27 [WARNING] Method Native AuthEV2First (LenCap=0) (Le=Yes) returned 9140
+2026-01-13 12:27:27 [WARNING] Method Native AuthEV2First (LenCap=0) (Le=No) returned 917E
+2026-01-13 12:27:27 [WARNING] Method Native AuthEV2First (No LenCap) (Le=Yes) returned 917E
+2026-01-13 12:27:27 [WARNING] Method Native AuthEV2First (No LenCap) (Le=No) returned 917E
+2026-01-13 12:27:27 [WARNING] Method Native AuthenticateAES (Le=Yes) returned 911C
+2026-01-13 12:27:27 [WARNING] Error 911C detected in Native AuthenticateAES. Re-selecting application context...
+2026-01-13 12:27:27 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 12:27:27 [INFO] Selection method 'ISO Select PICC (Full)' (Le=True) returned 9000
+2026-01-13 12:27:27 [INFO] Verifier 'GetApplicationIDs' returned 911C
+2026-01-13 12:27:27 [WARNING] Verifier 'GetApplicationIDs' returned DESFire status 911C, but not success/more-data. Continuing...
+2026-01-13 12:27:27 [INFO] Verifier 'GetVersion' returned 91AF
+2026-01-13 12:27:27 [INFO] Context verified with 'ISO Select PICC (Full)' using verifier 'GetVersion' (Status: 91AF)
+2026-01-13 12:27:27 [WARNING] Method Escape AuthEV2First (Le=Yes) returned 6900
+2026-01-13 12:27:27 [WARNING] Method Escape AuthEV2First (Le=No) returned 6900
+2026-01-13 12:27:27 [WARNING] Method ISO AuthEV2First (PCDcap2=0000) (Le=Yes) returned 6D00
+2026-01-13 12:27:27 [WARNING] Method ISO AuthenticateAES (Le=Yes) returned 6D00
+2026-01-13 12:27:27 [ERROR] Production key auth failed: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 12:27:27 [ERROR] Initialization failed for IVI FC177102, UID 046F8FB21F1E90: SDM Config Failed: Authentication failed with both default and production keys: P1 Fail: 6D00 (Authentication rejected by tag or reader)
+2026-01-13 13:05:45 [INFO] Starting UNICA NFC Initializer
+2026-01-13 13:06:02 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 13:06:02 [INFO] RX Select NDEF AID: 9000
+2026-01-13 13:06:02 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 13:06:02 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 13:06:02 [INFO] RX Select NDEF AID: 6985
+2026-01-13 13:06:02 [WARNING] Failed to select NDEF application
+2026-01-13 13:06:02 [INFO] Target Tag UID: 04708FB21F1E90
+2026-01-13 13:06:02 [INFO] NDEF URL written. Proceeding to SDM configuration...
+2026-01-13 13:06:02 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 13:06:02 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 13:06:02 [INFO] RX Select NDEF AID: 9000
+2026-01-13 13:06:02 [INFO] Attempting authentication with default key...
+2026-01-13 13:06:02 [INFO] TX Auth P1: 90 71 00 00 03 00 00 00 00
+2026-01-13 13:06:02 [INFO] RX Auth P1: 917E Data: 
+2026-01-13 13:06:02 [INFO] Attempting authentication with production key...
+2026-01-13 13:06:02 [INFO] TX Auth P1: 90 71 00 00 03 00 00 00 00
+2026-01-13 13:06:02 [INFO] RX Auth P1: 917E Data: 
+2026-01-13 13:06:02 [ERROR] Initialization failed for IVI FC177102, UID 04708FB21F1E90: SDM Config Failed: Auth failed (Default & Production): Auth P1 failed with status 917E
+2026-01-13 13:06:12 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 13:06:12 [INFO] RX Select NDEF AID: 9000
+2026-01-13 13:06:12 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 13:06:12 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 13:06:12 [INFO] RX Select NDEF AID: 6985
+2026-01-13 13:06:12 [WARNING] Failed to select NDEF application
+2026-01-13 13:06:12 [INFO] Target Tag UID: 04708FB21F1E90
+2026-01-13 13:06:12 [INFO] NDEF URL written. Proceeding to SDM configuration...
+2026-01-13 13:06:12 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 13:06:12 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 13:06:12 [INFO] RX Select NDEF AID: 9000
+2026-01-13 13:06:12 [INFO] Attempting authentication with default key...
+2026-01-13 13:06:12 [INFO] TX Auth P1: 90 71 00 00 03 00 00 00 00
+2026-01-13 13:06:12 [INFO] RX Auth P1: 917E Data: 
+2026-01-13 13:06:12 [INFO] Attempting authentication with production key...
+2026-01-13 13:06:12 [INFO] TX Auth P1: 90 71 00 00 03 00 00 00 00
+2026-01-13 13:06:12 [INFO] RX Auth P1: 917E Data: 
+2026-01-13 13:06:12 [ERROR] Initialization failed for IVI FC177102, UID 04708FB21F1E90: SDM Config Failed: Auth failed (Default & Production): Auth P1 failed with status 917E
+2026-01-13 16:21:16 [INFO] Starting UNICA NFC Initializer
+2026-01-13 16:21:57 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 16:21:57 [INFO] RX Select NDEF AID: 9000
+2026-01-13 16:21:57 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 16:21:57 [INFO] Target Tag UID: 04718FB21F1E90
+2026-01-13 16:21:57 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 16:21:57 [INFO] RX Select NDEF AID: 6985
+2026-01-13 16:21:57 [WARNING] SELECT NDEF AID failed with 6985, reconnecting...
+2026-01-13 16:21:57 [INFO] Attempting reconnect to tag...
+2026-01-13 16:21:58 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 16:21:58 [INFO] RX Select NDEF AID: 9000
+2026-01-13 16:21:58 [INFO] NDEF URL written. Proceeding to SDM configuration...
+2026-01-13 16:21:58 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 16:21:58 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 16:21:58 [INFO] RX Select NDEF AID: 9000
+2026-01-13 16:21:58 [INFO] Attempting authentication with default key...
+2026-01-13 16:21:58 [INFO] TX AuthEV2First P1: 90 71 00 00 02 00 00 00 (Lc=2, KeyNo=0)
+2026-01-13 16:21:58 [INFO] RX AuthEV2First P1: 91AF Data[16]: CE F7 EF 6C C8 C7 4D 26 36 1E E4 06 09 09 F8 0A
+2026-01-13 16:21:58 [INFO] TX AuthEV2First P2: 90 AF 00 00 20... (Lc=32)
+2026-01-13 16:21:58 [INFO] RX AuthEV2First P2: 9100
+2026-01-13 16:21:58 [INFO] AuthEV2First SUCCESS
+2026-01-13 16:21:58 [INFO] Authentication successful. Changing file settings...
+2026-01-13 16:21:58 [INFO] TX ChangeFileSettings: 90 5F 00 00 13 02 40 E0 00 E6 E1 E0 27 00 00 3A 00 00 27 00 00 46 00 00 00
+2026-01-13 16:21:58 [INFO] RX ChangeFileSettings: 917E
+2026-01-13 16:21:58 [ERROR] Initialization failed for IVI FC177102, UID 04718FB21F1E90: SDM Config Failed: Config Failed: 917E
+2026-01-13 16:22:09 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 16:22:09 [INFO] RX Select NDEF AID: 9000
+2026-01-13 16:22:09 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 16:22:09 [INFO] Target Tag UID: 04718FB21F1E90
+2026-01-13 16:22:09 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 16:22:09 [INFO] RX Select NDEF AID: 6985
+2026-01-13 16:22:09 [WARNING] SELECT NDEF AID failed with 6985, reconnecting...
+2026-01-13 16:22:09 [INFO] Attempting reconnect to tag...
+2026-01-13 16:22:09 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 16:22:09 [INFO] RX Select NDEF AID: 9000
+2026-01-13 16:22:09 [INFO] NDEF URL written. Proceeding to SDM configuration...
+2026-01-13 16:22:09 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 16:22:09 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 16:22:09 [INFO] RX Select NDEF AID: 9000
+2026-01-13 16:22:09 [INFO] Attempting authentication with default key...
+2026-01-13 16:22:09 [INFO] TX AuthEV2First P1: 90 71 00 00 02 00 00 00 (Lc=2, KeyNo=0)
+2026-01-13 16:22:09 [INFO] RX AuthEV2First P1: 91AF Data[16]: 50 4E 72 6E D7 6E 0D FC 5F 05 75 A9 81 4D 13 6B
+2026-01-13 16:22:09 [INFO] TX AuthEV2First P2: 90 AF 00 00 20... (Lc=32)
+2026-01-13 16:22:09 [INFO] RX AuthEV2First P2: 9100
+2026-01-13 16:22:09 [INFO] AuthEV2First SUCCESS
+2026-01-13 16:22:09 [INFO] Authentication successful. Changing file settings...
+2026-01-13 16:22:09 [INFO] TX ChangeFileSettings: 90 5F 00 00 13 02 40 E0 00 E6 E1 E0 27 00 00 3A 00 00 27 00 00 46 00 00 00
+2026-01-13 16:22:09 [INFO] RX ChangeFileSettings: 917E
+2026-01-13 16:22:09 [ERROR] Initialization failed for IVI FC177102, UID 04718FB21F1E90: SDM Config Failed: Config Failed: 917E
+2026-01-13 16:29:26 [INFO] Starting UNICA NFC Initializer
+2026-01-13 16:35:43 [INFO] Starting UNICA NFC Initializer
+2026-01-13 16:36:16 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 16:36:16 [INFO] RX Select NDEF AID: 9000
+2026-01-13 16:36:16 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 16:36:16 [INFO] Target Tag UID: 04718FB21F1E90
+2026-01-13 16:36:16 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 16:36:16 [INFO] RX Select NDEF AID: 6985
+2026-01-13 16:36:16 [WARNING] SELECT NDEF AID failed with 6985, reconnecting and retrying once...
+2026-01-13 16:36:16 [INFO] Attempting reconnect to tag...
+2026-01-13 16:36:17 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 16:36:17 [INFO] RX Select NDEF AID: 9000
+2026-01-13 16:36:17 [INFO] NDEF URL written. Proceeding to SDM configuration...
+2026-01-13 16:36:17 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 16:36:17 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 16:36:17 [INFO] RX Select NDEF AID: 9000
+2026-01-13 16:36:17 [INFO] Attempting authentication with default key...
+2026-01-13 16:36:17 [INFO] TX AuthEV2First P1: 90 71 00 00 03 00 00 00 00 (Lc=3, KeyNo=0)
+2026-01-13 16:36:17 [INFO] RX AuthEV2First P1: 917E Data[0]: (empty)
+2026-01-13 16:36:17 [INFO] Default key failed. Trying production key...
+2026-01-13 16:36:17 [INFO] TX AuthEV2First P1: 90 71 00 00 03 00 00 00 00 (Lc=3, KeyNo=0)
+2026-01-13 16:36:17 [INFO] RX AuthEV2First P1: 917E Data[0]: (empty)
+2026-01-13 16:36:17 [ERROR] Initialization failed for IVI FC177102, UID 04718FB21F1E90: SDM Config Failed: Auth failed (Default & Production): 917E Length Error - check Lc/Le formation
+2026-01-13 16:36:26 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 16:36:26 [INFO] RX Select NDEF AID: 9000
+2026-01-13 16:36:26 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 16:36:26 [INFO] Target Tag UID: 04708FB21F1E90
+2026-01-13 16:36:26 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 16:36:26 [INFO] RX Select NDEF AID: 6985
+2026-01-13 16:36:26 [WARNING] SELECT NDEF AID failed with 6985, reconnecting and retrying once...
+2026-01-13 16:36:26 [INFO] Attempting reconnect to tag...
+2026-01-13 16:36:26 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 16:36:26 [INFO] RX Select NDEF AID: 9000
+2026-01-13 16:36:26 [INFO] NDEF URL written. Proceeding to SDM configuration...
+2026-01-13 16:36:27 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 16:36:27 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 16:36:27 [INFO] RX Select NDEF AID: 9000
+2026-01-13 16:36:27 [INFO] Attempting authentication with default key...
+2026-01-13 16:36:27 [INFO] TX AuthEV2First P1: 90 71 00 00 03 00 00 00 00 (Lc=3, KeyNo=0)
+2026-01-13 16:36:27 [INFO] RX AuthEV2First P1: 917E Data[0]: (empty)
+2026-01-13 16:36:27 [INFO] Default key failed. Trying production key...
+2026-01-13 16:36:27 [INFO] TX AuthEV2First P1: 90 71 00 00 03 00 00 00 00 (Lc=3, KeyNo=0)
+2026-01-13 16:36:27 [INFO] RX AuthEV2First P1: 917E Data[0]: (empty)
+2026-01-13 16:36:27 [ERROR] Initialization failed for IVI FC177102, UID 04708FB21F1E90: SDM Config Failed: Auth failed (Default & Production): 917E Length Error - check Lc/Le formation
+2026-01-13 16:43:41 [INFO] Starting UNICA NFC Initializer
+2026-01-13 16:44:01 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 16:44:01 [INFO] RX Select NDEF AID: 9000
+2026-01-13 16:44:01 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 16:44:01 [INFO] Target Tag UID: 04718FB21F1E90
+2026-01-13 16:44:01 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 16:44:01 [INFO] RX Select NDEF AID: 6985
+2026-01-13 16:44:01 [WARNING] SELECT NDEF AID failed with 6985, reconnecting and retrying once...
+2026-01-13 16:44:01 [INFO] Attempting reconnect to tag...
+2026-01-13 16:44:01 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 16:44:01 [INFO] RX Select NDEF AID: 9000
+2026-01-13 16:44:01 [INFO] NDEF URL written. Proceeding to SDM configuration...
+2026-01-13 16:44:02 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 16:44:02 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 16:44:02 [INFO] RX Select NDEF AID: 9000
+2026-01-13 16:44:02 [INFO] Attempting authentication with default key...
+2026-01-13 16:44:02 [INFO] TX AuthEV2First P1: 90 71 00 00 03 00 00 00 00 (Lc=3, KeyNo=0)
+2026-01-13 16:44:02 [INFO] RX AuthEV2First P1: 917E Data[0]: (empty)
+2026-01-13 16:44:02 [INFO] Default key failed. Trying production key...
+2026-01-13 16:44:02 [INFO] TX AuthEV2First P1: 90 71 00 00 03 00 00 00 00 (Lc=3, KeyNo=0)
+2026-01-13 16:44:02 [INFO] RX AuthEV2First P1: 917E Data[0]: (empty)
+2026-01-13 16:44:02 [ERROR] Initialization failed for IVI FC177102, UID 04718FB21F1E90: SDM Config Failed: Auth failed (Default & Production): 917E Length Error - check Lc/Le formation
+2026-01-13 16:44:13 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 16:44:13 [INFO] RX Select NDEF AID: 9000
+2026-01-13 16:44:13 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 16:44:13 [INFO] Target Tag UID: 04708FB21F1E90
+2026-01-13 16:44:13 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 16:44:13 [INFO] RX Select NDEF AID: 6985
+2026-01-13 16:44:13 [WARNING] SELECT NDEF AID failed with 6985, reconnecting and retrying once...
+2026-01-13 16:44:13 [INFO] Attempting reconnect to tag...
+2026-01-13 16:44:13 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 16:44:13 [INFO] RX Select NDEF AID: 9000
+2026-01-13 16:44:13 [INFO] NDEF URL written. Proceeding to SDM configuration...
+2026-01-13 16:44:13 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 16:44:13 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 16:44:13 [INFO] RX Select NDEF AID: 9000
+2026-01-13 16:44:13 [INFO] Attempting authentication with default key...
+2026-01-13 16:44:13 [INFO] TX AuthEV2First P1: 90 71 00 00 03 00 00 00 00 (Lc=3, KeyNo=0)
+2026-01-13 16:44:13 [INFO] RX AuthEV2First P1: 917E Data[0]: (empty)
+2026-01-13 16:44:13 [INFO] Default key failed. Trying production key...
+2026-01-13 16:44:13 [INFO] TX AuthEV2First P1: 90 71 00 00 03 00 00 00 00 (Lc=3, KeyNo=0)
+2026-01-13 16:44:13 [INFO] RX AuthEV2First P1: 917E Data[0]: (empty)
+2026-01-13 16:44:13 [ERROR] Initialization failed for IVI FC177102, UID 04708FB21F1E90: SDM Config Failed: Auth failed (Default & Production): 917E Length Error - check Lc/Le formation
+2026-01-13 16:48:16 [INFO] Starting UNICA NFC Initializer
+2026-01-13 16:48:34 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 16:48:34 [INFO] RX Select NDEF AID: 9000
+2026-01-13 16:48:34 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 16:48:34 [INFO] Target Tag UID: 04718FB21F1E90
+2026-01-13 16:48:34 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 16:48:34 [INFO] RX Select NDEF AID: 6985
+2026-01-13 16:48:34 [WARNING] SELECT NDEF AID failed with 6985, reconnecting and retrying once...
+2026-01-13 16:48:34 [INFO] Attempting reconnect to tag...
+2026-01-13 16:48:34 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 16:48:34 [INFO] RX Select NDEF AID: 9000
+2026-01-13 16:48:34 [INFO] NDEF URL written. Proceeding to SDM configuration...
+2026-01-13 16:48:35 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 16:48:35 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 16:48:35 [INFO] RX Select NDEF AID: 9000
+2026-01-13 16:48:35 [INFO] Attempting authentication with default key...
+2026-01-13 16:48:35 [INFO] TX AuthEV2First P1: 90 71 00 00 03 00 00 00 00 (Lc=3, KeyNo=0)
+2026-01-13 16:48:35 [INFO] RX AuthEV2First P1: 917E Data[0]: (empty)
+2026-01-13 16:48:35 [INFO] Default key failed. Trying production key...
+2026-01-13 16:48:35 [INFO] TX AuthEV2First P1: 90 71 00 00 03 00 00 00 00 (Lc=3, KeyNo=0)
+2026-01-13 16:48:35 [INFO] RX AuthEV2First P1: 917E Data[0]: (empty)
+2026-01-13 16:48:35 [ERROR] Initialization failed for IVI FC177102, UID 04718FB21F1E90: SDM Config Failed: Auth failed (Default & Production): 917E Length Error - check Lc/Le formation
+2026-01-13 16:48:42 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 16:48:42 [INFO] RX Select NDEF AID: 9000
+2026-01-13 16:48:42 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 16:48:42 [INFO] Target Tag UID: 04708FB21F1E90
+2026-01-13 16:48:42 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 16:48:42 [INFO] RX Select NDEF AID: 6985
+2026-01-13 16:48:42 [WARNING] SELECT NDEF AID failed with 6985, reconnecting and retrying once...
+2026-01-13 16:48:42 [INFO] Attempting reconnect to tag...
+2026-01-13 16:48:43 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 16:48:43 [INFO] RX Select NDEF AID: 9000
+2026-01-13 16:48:43 [INFO] NDEF URL written. Proceeding to SDM configuration...
+2026-01-13 16:48:43 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 16:48:43 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 16:48:43 [INFO] RX Select NDEF AID: 9000
+2026-01-13 16:48:43 [INFO] Attempting authentication with default key...
+2026-01-13 16:48:43 [INFO] TX AuthEV2First P1: 90 71 00 00 03 00 00 00 00 (Lc=3, KeyNo=0)
+2026-01-13 16:48:43 [INFO] RX AuthEV2First P1: 917E Data[0]: (empty)
+2026-01-13 16:48:43 [INFO] Default key failed. Trying production key...
+2026-01-13 16:48:43 [INFO] TX AuthEV2First P1: 90 71 00 00 03 00 00 00 00 (Lc=3, KeyNo=0)
+2026-01-13 16:48:43 [INFO] RX AuthEV2First P1: 917E Data[0]: (empty)
+2026-01-13 16:48:43 [ERROR] Initialization failed for IVI FC177102, UID 04708FB21F1E90: SDM Config Failed: Auth failed (Default & Production): 917E Length Error - check Lc/Le formation
+2026-01-13 16:48:49 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 16:48:49 [INFO] RX Select NDEF AID: 9000
+2026-01-13 16:48:49 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 16:48:49 [INFO] Target Tag UID: 046F8FB21F1E90
+2026-01-13 16:48:49 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 16:48:49 [INFO] RX Select NDEF AID: 6985
+2026-01-13 16:48:49 [WARNING] SELECT NDEF AID failed with 6985, reconnecting and retrying once...
+2026-01-13 16:48:49 [INFO] Attempting reconnect to tag...
+2026-01-13 16:48:49 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 16:48:49 [INFO] RX Select NDEF AID: 9000
+2026-01-13 16:48:49 [INFO] NDEF URL written. Proceeding to SDM configuration...
+2026-01-13 16:48:50 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 16:48:50 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 16:48:50 [INFO] RX Select NDEF AID: 9000
+2026-01-13 16:48:50 [INFO] Attempting authentication with default key...
+2026-01-13 16:48:50 [INFO] TX AuthEV2First P1: 90 71 00 00 03 00 00 00 00 (Lc=3, KeyNo=0)
+2026-01-13 16:48:50 [INFO] RX AuthEV2First P1: 917E Data[0]: (empty)
+2026-01-13 16:48:50 [INFO] Default key failed. Trying production key...
+2026-01-13 16:48:50 [INFO] TX AuthEV2First P1: 90 71 00 00 03 00 00 00 00 (Lc=3, KeyNo=0)
+2026-01-13 16:48:50 [INFO] RX AuthEV2First P1: 917E Data[0]: (empty)
+2026-01-13 16:48:50 [ERROR] Initialization failed for IVI FC177102, UID 046F8FB21F1E90: SDM Config Failed: Auth failed (Default & Production): 917E Length Error - check Lc/Le formation
+2026-01-13 17:30:59 [INFO] Starting UNICA NFC Initializer
+2026-01-13 17:31:10 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 17:31:10 [INFO] RX Select NDEF AID: 9000
+2026-01-13 17:31:10 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 17:31:10 [INFO] Target Tag UID: 04708FB21F1E90
+2026-01-13 17:31:10 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 17:31:10 [INFO] RX Select NDEF AID: 6985
+2026-01-13 17:31:10 [WARNING] SELECT NDEF AID failed with 6985, reconnecting and retrying once...
+2026-01-13 17:31:10 [INFO] Attempting reconnect to tag...
+2026-01-13 17:31:10 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 17:31:10 [INFO] RX Select NDEF AID: 9000
+2026-01-13 17:31:11 [INFO] NDEF URL written. Proceeding to SDM configuration...
+2026-01-13 17:31:11 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 17:31:11 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 17:31:11 [INFO] RX Select NDEF AID: 9000
+2026-01-13 17:31:11 [INFO] Attempting authentication with default key...
+2026-01-13 17:31:11 [INFO] TX AuthEV2First P1: 90 71 00 00 03 00 00 00 00 (Lc=3, KeyNo=0)
+2026-01-13 17:31:11 [INFO] RX AuthEV2First P1: 917E Data[0]: (empty)
+2026-01-13 17:31:11 [INFO] Default key failed. Trying production key...
+2026-01-13 17:31:11 [INFO] TX AuthEV2First P1: 90 71 00 00 03 00 00 00 00 (Lc=3, KeyNo=0)
+2026-01-13 17:31:11 [INFO] RX AuthEV2First P1: 917E Data[0]: (empty)
+2026-01-13 17:31:11 [ERROR] Initialization failed for IVI FC177102, UID 04708FB21F1E90: SDM Config Failed: Auth failed (Default & Production): 917E Length Error - check Lc/Le formation
+2026-01-13 17:31:29 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 17:31:29 [INFO] RX Select NDEF AID: 9000
+2026-01-13 17:31:29 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 17:31:29 [INFO] Target Tag UID: 04708FB21F1E90
+2026-01-13 17:31:29 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 17:31:29 [INFO] RX Select NDEF AID: 6985
+2026-01-13 17:31:29 [WARNING] SELECT NDEF AID failed with 6985, reconnecting and retrying once...
+2026-01-13 17:31:29 [INFO] Attempting reconnect to tag...
+2026-01-13 17:31:30 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 17:31:30 [INFO] RX Select NDEF AID: 9000
+2026-01-13 17:31:30 [INFO] NDEF URL written. Proceeding to SDM configuration...
+2026-01-13 17:31:30 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 17:31:30 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 17:31:30 [INFO] RX Select NDEF AID: 9000
+2026-01-13 17:31:30 [INFO] Attempting authentication with default key...
+2026-01-13 17:31:30 [INFO] TX AuthEV2First P1: 90 71 00 00 03 00 00 00 00 (Lc=3, KeyNo=0)
+2026-01-13 17:31:30 [INFO] RX AuthEV2First P1: 917E Data[0]: (empty)
+2026-01-13 17:31:30 [INFO] Default key failed. Trying production key...
+2026-01-13 17:31:30 [INFO] TX AuthEV2First P1: 90 71 00 00 03 00 00 00 00 (Lc=3, KeyNo=0)
+2026-01-13 17:31:30 [INFO] RX AuthEV2First P1: 917E Data[0]: (empty)
+2026-01-13 17:31:30 [ERROR] Initialization failed for IVI FC177102, UID 04708FB21F1E90: SDM Config Failed: Auth failed (Default & Production): 917E Length Error - check Lc/Le formation
+2026-01-13 17:31:36 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 17:31:36 [INFO] RX Select NDEF AID: 9000
+2026-01-13 17:31:36 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 17:31:36 [INFO] Target Tag UID: 046F8FB21F1E90
+2026-01-13 17:31:36 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 17:31:36 [INFO] RX Select NDEF AID: 6985
+2026-01-13 17:31:36 [WARNING] SELECT NDEF AID failed with 6985, reconnecting and retrying once...
+2026-01-13 17:31:36 [INFO] Attempting reconnect to tag...
+2026-01-13 17:31:37 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 17:31:37 [INFO] RX Select NDEF AID: 9000
+2026-01-13 17:31:37 [INFO] NDEF URL written. Proceeding to SDM configuration...
+2026-01-13 17:31:37 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 17:31:37 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 17:31:37 [INFO] RX Select NDEF AID: 9000
+2026-01-13 17:31:37 [INFO] Attempting authentication with default key...
+2026-01-13 17:31:37 [INFO] TX AuthEV2First P1: 90 71 00 00 03 00 00 00 00 (Lc=3, KeyNo=0)
+2026-01-13 17:31:37 [INFO] RX AuthEV2First P1: 917E Data[0]: (empty)
+2026-01-13 17:31:37 [INFO] Default key failed. Trying production key...
+2026-01-13 17:31:37 [INFO] TX AuthEV2First P1: 90 71 00 00 03 00 00 00 00 (Lc=3, KeyNo=0)
+2026-01-13 17:31:37 [INFO] RX AuthEV2First P1: 917E Data[0]: (empty)
+2026-01-13 17:31:37 [ERROR] Initialization failed for IVI FC177102, UID 046F8FB21F1E90: SDM Config Failed: Auth failed (Default & Production): 917E Length Error - check Lc/Le formation
+2026-01-13 17:31:43 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 17:31:43 [INFO] RX Select NDEF AID: 9000
+2026-01-13 17:31:43 [INFO] Starting NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 17:31:43 [INFO] Target Tag UID: 04718FB21F1E90
+2026-01-13 17:31:43 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 17:31:43 [INFO] RX Select NDEF AID: 6985
+2026-01-13 17:31:43 [WARNING] SELECT NDEF AID failed with 6985, reconnecting and retrying once...
+2026-01-13 17:31:43 [INFO] Attempting reconnect to tag...
+2026-01-13 17:31:43 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 17:31:43 [INFO] RX Select NDEF AID: 9000
+2026-01-13 17:31:43 [INFO] NDEF URL written. Proceeding to SDM configuration...
+2026-01-13 17:31:43 [INFO] Configuring SDM. Offsets: UID=39, CTR=58, MAC=70
+2026-01-13 17:31:43 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 17:31:43 [INFO] RX Select NDEF AID: 9000
+2026-01-13 17:31:43 [INFO] Attempting authentication with default key...
+2026-01-13 17:31:43 [INFO] TX AuthEV2First P1: 90 71 00 00 03 00 00 00 00 (Lc=3, KeyNo=0)
+2026-01-13 17:31:43 [INFO] RX AuthEV2First P1: 917E Data[0]: (empty)
+2026-01-13 17:31:43 [INFO] Default key failed. Trying production key...
+2026-01-13 17:31:43 [INFO] TX AuthEV2First P1: 90 71 00 00 03 00 00 00 00 (Lc=3, KeyNo=0)
+2026-01-13 17:31:43 [INFO] RX AuthEV2First P1: 917E Data[0]: (empty)
+2026-01-13 17:31:43 [ERROR] Initialization failed for IVI FC177102, UID 04718FB21F1E90: SDM Config Failed: Auth failed (Default & Production): 917E Length Error - check Lc/Le formation
+2026-01-13 17:36:24 [INFO] Starting UNICA NFC Initializer
+2026-01-13 17:36:35 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 17:36:35 [INFO] RX Select NDEF AID: 9000
+2026-01-13 17:36:35 [INFO] Starting SIMPLIFIED NTAG 424 DNA initialization for IVI: fc177102
+2026-01-13 17:36:35 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 17:36:35 [INFO] RX Select NDEF AID: 6985
+2026-01-13 17:36:35 [WARNING] SELECT NDEF AID failed with 6985, reconnecting and retrying once...
+2026-01-13 17:36:35 [INFO] Attempting reconnect to tag...
+2026-01-13 17:36:36 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 17:36:36 [INFO] RX Select NDEF AID: 9000
+2026-01-13 17:36:36 [INFO] URL written. Proceeding to Seal (Master Key change)...
+2026-01-13 17:36:36 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 17:36:36 [INFO] TX AuthEV2First P1: 90 71 00 00 03 00 00 00 00 (Lc=3)
+2026-01-13 17:36:36 [WARNING] Auth P1 failed with 917E (Length Error) for Lc=3, trying next...
+2026-01-13 17:36:36 [INFO] TX AuthEV2First P1: 90 71 00 00 01 00 00 (Lc=1)
+2026-01-13 17:36:36 [WARNING] Auth P1 failed with 917E (Length Error) for Lc=1, trying next...
+2026-01-13 17:36:36 [INFO] Default key failed. Checking if already sealed...
+2026-01-13 17:36:36 [INFO] TX AuthEV2First P1: 90 71 00 00 03 00 00 00 00 (Lc=3)
+2026-01-13 17:36:36 [WARNING] Auth P1 failed with 917E (Length Error) for Lc=3, trying next...
+2026-01-13 17:36:36 [INFO] TX AuthEV2First P1: 90 71 00 00 01 00 00 (Lc=1)
+2026-01-13 17:36:36 [WARNING] Auth P1 failed with 917E (Length Error) for Lc=1, trying next...
+2026-01-13 17:36:36 [ERROR] Initialization failed for IVI fc177102, UID 046F8FB21F1E90: Seal Failed: Authentication failed: Auth P1 failed all attempts
+2026-01-13 17:36:41 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 17:36:41 [INFO] RX Select NDEF AID: 9000
+2026-01-13 17:36:41 [INFO] Starting SIMPLIFIED NTAG 424 DNA initialization for IVI: fc177102
+2026-01-13 17:36:41 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 17:36:41 [INFO] RX Select NDEF AID: 6985
+2026-01-13 17:36:41 [WARNING] SELECT NDEF AID failed with 6985, reconnecting and retrying once...
+2026-01-13 17:36:41 [INFO] Attempting reconnect to tag...
+2026-01-13 17:36:41 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 17:36:41 [INFO] RX Select NDEF AID: 9000
+2026-01-13 17:36:41 [INFO] URL written. Proceeding to Seal (Master Key change)...
+2026-01-13 17:36:41 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 17:36:41 [INFO] TX AuthEV2First P1: 90 71 00 00 03 00 00 00 00 (Lc=3)
+2026-01-13 17:36:41 [WARNING] Auth P1 failed with 917E (Length Error) for Lc=3, trying next...
+2026-01-13 17:36:41 [INFO] TX AuthEV2First P1: 90 71 00 00 01 00 00 (Lc=1)
+2026-01-13 17:36:41 [WARNING] Auth P1 failed with 917E (Length Error) for Lc=1, trying next...
+2026-01-13 17:36:41 [INFO] Default key failed. Checking if already sealed...
+2026-01-13 17:36:41 [INFO] TX AuthEV2First P1: 90 71 00 00 03 00 00 00 00 (Lc=3)
+2026-01-13 17:36:41 [WARNING] Auth P1 failed with 917E (Length Error) for Lc=3, trying next...
+2026-01-13 17:36:41 [INFO] TX AuthEV2First P1: 90 71 00 00 01 00 00 (Lc=1)
+2026-01-13 17:36:41 [WARNING] Auth P1 failed with 917E (Length Error) for Lc=1, trying next...
+2026-01-13 17:36:41 [ERROR] Initialization failed for IVI fc177102, UID 046F8FB21F1E90: Seal Failed: Authentication failed: Auth P1 failed all attempts
+2026-01-13 17:36:47 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 17:36:48 [INFO] RX Select NDEF AID: 9000
+2026-01-13 17:36:48 [INFO] Starting SIMPLIFIED NTAG 424 DNA initialization for IVI: fc177102
+2026-01-13 17:36:48 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 17:36:48 [INFO] RX Select NDEF AID: 6985
+2026-01-13 17:36:48 [WARNING] SELECT NDEF AID failed with 6985, reconnecting and retrying once...
+2026-01-13 17:36:48 [INFO] Attempting reconnect to tag...
+2026-01-13 17:36:48 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 17:36:48 [INFO] RX Select NDEF AID: 9000
+2026-01-13 17:36:48 [INFO] URL written. Proceeding to Seal (Master Key change)...
+2026-01-13 17:36:48 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 17:36:48 [INFO] TX AuthEV2First P1: 90 71 00 00 03 00 00 00 00 (Lc=3)
+2026-01-13 17:36:48 [WARNING] Auth P1 failed with 917E (Length Error) for Lc=3, trying next...
+2026-01-13 17:36:48 [INFO] TX AuthEV2First P1: 90 71 00 00 01 00 00 (Lc=1)
+2026-01-13 17:36:48 [WARNING] Auth P1 failed with 917E (Length Error) for Lc=1, trying next...
+2026-01-13 17:36:48 [INFO] Default key failed. Checking if already sealed...
+2026-01-13 17:36:48 [INFO] TX AuthEV2First P1: 90 71 00 00 03 00 00 00 00 (Lc=3)
+2026-01-13 17:36:48 [WARNING] Auth P1 failed with 917E (Length Error) for Lc=3, trying next...
+2026-01-13 17:36:48 [INFO] TX AuthEV2First P1: 90 71 00 00 01 00 00 (Lc=1)
+2026-01-13 17:36:48 [WARNING] Auth P1 failed with 917E (Length Error) for Lc=1, trying next...
+2026-01-13 17:36:48 [ERROR] Initialization failed for IVI fc177102, UID 04718FB21F1E90: Seal Failed: Authentication failed: Auth P1 failed all attempts
+2026-01-13 23:35:44 [INFO] Starting UNICA NFC Initializer
+2026-01-13 23:36:03 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 23:36:03 [INFO] RX Select NDEF AID: 9000
+2026-01-13 23:36:03 [INFO] Starting SIMPLIFIED NTAG 424 DNA initialization for IVI: fc11122
+2026-01-13 23:36:03 [INFO] Step 1: Writing NDEF URL...
+2026-01-13 23:36:03 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 23:36:03 [INFO] RX Select NDEF AID: 6985
+2026-01-13 23:36:03 [WARNING] SELECT NDEF AID failed with 6985, reconnecting and retrying once...
+2026-01-13 23:36:03 [INFO] Attempting reconnect to tag...
+2026-01-13 23:36:03 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 23:36:03 [INFO] RX Select NDEF AID: 9000
+2026-01-13 23:36:03 [INFO] URL written successfully. Step 2: Sealing tag...
+2026-01-13 23:36:03 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 23:36:03 [INFO] TX AuthEV2First P1: 90 71 00 00 02 00 00 00 (Lc=2)
+2026-01-13 23:36:03 [INFO] TX AuthEV2First P2: 90 AF 00 00 20... (CLA=90)
+2026-01-13 23:36:03 [INFO] AuthEV2First SUCCESS
+2026-01-13 23:36:03 [INFO] Authenticated with default key. Changing keys...
+2026-01-13 23:36:03 [INFO] TX ChangeKey 0: 90 C4 00 00 21 00... (Lc=33)
+2026-01-13 23:36:03 [INFO] RX ChangeKey 0: 917E
+2026-01-13 23:36:03 [ERROR] Seal failed: Failed to change Master Key
+2026-01-13 23:36:03 [ERROR] Initialization failed for IVI fc11122, UID 046F8FB21F1E90: Seal Failed: Failed to change Master Key
+2026-01-13 23:36:10 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 23:36:10 [INFO] RX Select NDEF AID: 9000
+2026-01-13 23:36:10 [INFO] Starting SIMPLIFIED NTAG 424 DNA initialization for IVI: fc11122
+2026-01-13 23:36:10 [INFO] Step 1: Writing NDEF URL...
+2026-01-13 23:36:10 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 23:36:10 [INFO] RX Select NDEF AID: 6985
+2026-01-13 23:36:10 [WARNING] SELECT NDEF AID failed with 6985, reconnecting and retrying once...
+2026-01-13 23:36:10 [INFO] Attempting reconnect to tag...
+2026-01-13 23:36:10 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 23:36:10 [INFO] RX Select NDEF AID: 9000
+2026-01-13 23:36:10 [INFO] URL written successfully. Step 2: Sealing tag...
+2026-01-13 23:36:10 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 23:36:10 [INFO] TX AuthEV2First P1: 90 71 00 00 02 00 00 00 (Lc=2)
+2026-01-13 23:36:10 [INFO] TX AuthEV2First P2: 90 AF 00 00 20... (CLA=90)
+2026-01-13 23:36:10 [INFO] AuthEV2First SUCCESS
+2026-01-13 23:36:10 [INFO] Authenticated with default key. Changing keys...
+2026-01-13 23:36:10 [INFO] TX ChangeKey 0: 90 C4 00 00 21 00... (Lc=33)
+2026-01-13 23:36:10 [INFO] RX ChangeKey 0: 917E
+2026-01-13 23:36:10 [ERROR] Seal failed: Failed to change Master Key
+2026-01-13 23:36:10 [ERROR] Initialization failed for IVI fc11122, UID 046F8FB21F1E90: Seal Failed: Failed to change Master Key
+2026-01-13 23:36:18 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 23:36:18 [INFO] RX Select NDEF AID: 9000
+2026-01-13 23:36:18 [INFO] Starting SIMPLIFIED NTAG 424 DNA initialization for IVI: fc11122
+2026-01-13 23:36:18 [INFO] Step 1: Writing NDEF URL...
+2026-01-13 23:36:18 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 23:36:18 [INFO] RX Select NDEF AID: 6985
+2026-01-13 23:36:18 [WARNING] SELECT NDEF AID failed with 6985, reconnecting and retrying once...
+2026-01-13 23:36:18 [INFO] Attempting reconnect to tag...
+2026-01-13 23:36:18 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 23:36:18 [INFO] RX Select NDEF AID: 9000
+2026-01-13 23:36:18 [INFO] URL written successfully. Step 2: Sealing tag...
+2026-01-13 23:36:18 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 23:36:18 [INFO] TX AuthEV2First P1: 90 71 00 00 02 00 00 00 (Lc=2)
+2026-01-13 23:36:18 [INFO] TX AuthEV2First P2: 90 AF 00 00 20... (CLA=90)
+2026-01-13 23:36:18 [INFO] AuthEV2First SUCCESS
+2026-01-13 23:36:18 [INFO] Authenticated with default key. Changing keys...
+2026-01-13 23:36:18 [INFO] TX ChangeKey 0: 90 C4 00 00 21 00... (Lc=33)
+2026-01-13 23:36:18 [INFO] RX ChangeKey 0: 917E
+2026-01-13 23:36:18 [ERROR] Seal failed: Failed to change Master Key
+2026-01-13 23:36:18 [ERROR] Initialization failed for IVI fc11122, UID 04718FB21F1E90: Seal Failed: Failed to change Master Key
+2026-01-13 23:36:43 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 23:36:43 [INFO] RX Select NDEF AID: 9000
+2026-01-13 23:36:43 [INFO] Starting SIMPLIFIED NTAG 424 DNA initialization for IVI: fc111221
+2026-01-13 23:36:43 [INFO] Step 1: Writing NDEF URL...
+2026-01-13 23:36:43 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 23:36:43 [INFO] RX Select NDEF AID: 6985
+2026-01-13 23:36:43 [WARNING] SELECT NDEF AID failed with 6985, reconnecting and retrying once...
+2026-01-13 23:36:43 [INFO] Attempting reconnect to tag...
+2026-01-13 23:36:43 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 23:36:43 [INFO] RX Select NDEF AID: 9000
+2026-01-13 23:36:43 [INFO] URL written successfully. Step 2: Sealing tag...
+2026-01-13 23:36:43 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-13 23:36:43 [INFO] TX AuthEV2First P1: 90 71 00 00 02 00 00 00 (Lc=2)
+2026-01-13 23:36:43 [INFO] TX AuthEV2First P2: 90 AF 00 00 20... (CLA=90)
+2026-01-13 23:36:43 [INFO] AuthEV2First SUCCESS
+2026-01-13 23:36:43 [INFO] Authenticated with default key. Changing keys...
+2026-01-13 23:36:43 [INFO] TX ChangeKey 0: 90 C4 00 00 21 00... (Lc=33)
+2026-01-13 23:36:43 [INFO] RX ChangeKey 0: 917E
+2026-01-13 23:36:43 [ERROR] Seal failed: Failed to change Master Key
+2026-01-13 23:36:43 [ERROR] Initialization failed for IVI fc111221, UID 04718FB21F1E90: Seal Failed: Failed to change Master Key
+2026-01-13 23:38:25 [INFO] Starting UNICA NFC Initializer
+2026-01-13 23:38:33 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 23:38:33 [INFO] RX Select NDEF AID: 9000
+2026-01-13 23:38:33 [INFO] Starting SIMPLIFIED NTAG 424 DNA initialization for IVI: FC177102
+2026-01-13 23:38:33 [INFO] Step 1: Writing NDEF URL...
+2026-01-13 23:38:33 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 23:38:33 [INFO] RX Select NDEF AID: 6985
+2026-01-13 23:38:33 [WARNING] SELECT NDEF AID failed with 6985, reconnecting and retrying once...
+2026-01-13 23:38:33 [INFO] Attempting reconnect to tag...
+2026-01-13 23:38:33 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-13 23:38:33 [INFO] RX Select NDEF AID: 9000
+2026-01-13 23:38:33 [INFO] SUCCESS: Tag 04718FB21F1E90 initialized with URL (NOT SEALED - test mode).
+2026-01-13 23:38:33 [INFO] Successfully initialized tag. IVI: FC177102, UID: 04718FB21F1E90, Type: NTAG_UNKNOWN
+2026-01-13 23:38:35 [WARNING] Registration failed for 04718FB21F1E90, adding to offline queue: Unauthorized
+2026-01-14 00:18:37 [INFO] Starting UNICA NFC Initializer
+2026-01-14 00:19:06 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-14 00:19:06 [INFO] RX Select NDEF AID: 9000
+2026-01-14 00:19:06 [INFO] Starting NTAG 424 DNA SUN initialization for IVI: FC177102
+2026-01-14 00:19:06 [INFO] Target Tag UID: 04718FB21F1E90
+2026-01-14 00:19:06 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-14 00:19:06 [INFO] RX Select NDEF AID: 6985
+2026-01-14 00:19:06 [WARNING] SELECT NDEF AID failed with 6985, reconnecting and retrying once...
+2026-01-14 00:19:06 [INFO] Attempting reconnect to tag...
+2026-01-14 00:19:06 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-14 00:19:06 [INFO] RX Select NDEF AID: 9000
+2026-01-14 00:19:06 [INFO] URL Template: https://unicahistory.com/v/FC177102?uid=00000000000000&ctr=000000&cmac=0000000000000000
+2026-01-14 00:19:06 [INFO] SDM Offsets - UID: 39, CTR: 58, CMAC: 70
+2026-01-14 00:19:06 [INFO] NDEF URL template written. Configuring SDM...
+2026-01-14 00:19:06 [INFO] Configuring SDM/SUN. Offsets: UID=39, CTR=58, CMAC=70
+2026-01-14 00:19:06 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-14 00:19:06 [INFO] Attempting authentication for SDM configuration...
+2026-01-14 00:19:06 [INFO] TX AuthEV2First P1: 90 71 00 00 02 00 00 00 (Lc=2)
+2026-01-14 00:19:06 [INFO] TX AuthEV2First P2: 90 AF 00 00 20... (CLA=90)
+2026-01-14 00:19:06 [INFO] AuthEV2First SUCCESS
+2026-01-14 00:19:06 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-14 00:19:06 [INFO] RX Select NDEF AID: 9000
+2026-01-14 00:19:06 [INFO] Authentication successful. Configuring SDM file settings...
+2026-01-14 00:19:06 [INFO] TX ChangeFileSettings (SDM): 90 5F 00 00 10 02 40 E0 00 C6 21 00 27 00 00 3A 00 00 46 00 00 00
+2026-01-14 00:19:06 [INFO] RX ChangeFileSettings: 91AE
+2026-01-14 00:19:06 [WARNING] SDM Config skipped/failed: SDM Config Failed: 91AE
+2026-01-14 00:19:06 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-14 00:19:06 [INFO] TX AuthEV2First P1: 90 71 00 00 02 00 00 00 (Lc=2)
+2026-01-14 00:19:06 [INFO] TX AuthEV2First P2: 90 AF 00 00 20... (CLA=90)
+2026-01-14 00:19:06 [INFO] AuthEV2First SUCCESS
+2026-01-14 00:19:06 [INFO] Authenticated with default key. Changing keys...
+2026-01-14 00:19:06 [INFO] TX ChangeKey 0: 90 C4 00 00 21 00 C8... (Lc=33, EncLen=32)
+2026-01-14 00:19:06 [INFO] RX ChangeKey 0: 917E
+2026-01-14 00:19:06 [WARNING] ChangeKey 0 got 917E, trying without Le...
+2026-01-14 00:19:06 [INFO] RX ChangeKey 0 (no Le): 917E
+2026-01-14 00:19:06 [WARNING] Seal skipped: Failed to change Master Key
+2026-01-14 00:19:06 [INFO] Successfully initialized tag. IVI: FC177102, UID: 04718FB21F1E90, Type: NTAG_UNKNOWN
+2026-01-14 00:19:06 [WARNING] Registration failed for 04718FB21F1E90, adding to offline queue: Unauthorized
+2026-01-14 00:20:01 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-14 00:20:01 [INFO] RX Select NDEF AID: 9000
+2026-01-14 00:20:01 [INFO] Starting NTAG 424 DNA SUN initialization for IVI: FC177102
+2026-01-14 00:20:01 [INFO] Target Tag UID: 046F8FB21F1E90
+2026-01-14 00:20:01 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-14 00:20:01 [INFO] RX Select NDEF AID: 6985
+2026-01-14 00:20:01 [WARNING] SELECT NDEF AID failed with 6985, reconnecting and retrying once...
+2026-01-14 00:20:01 [INFO] Attempting reconnect to tag...
+2026-01-14 00:20:02 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-14 00:20:02 [INFO] RX Select NDEF AID: 9000
+2026-01-14 00:20:02 [INFO] URL Template: https://unicahistory.com/v/FC177102?uid=00000000000000&ctr=000000&cmac=0000000000000000
+2026-01-14 00:20:02 [INFO] SDM Offsets - UID: 39, CTR: 58, CMAC: 70
+2026-01-14 00:20:02 [INFO] NDEF URL template written. Configuring SDM...
+2026-01-14 00:20:02 [INFO] Configuring SDM/SUN. Offsets: UID=39, CTR=58, CMAC=70
+2026-01-14 00:20:02 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-14 00:20:02 [INFO] Attempting authentication for SDM configuration...
+2026-01-14 00:20:02 [INFO] TX AuthEV2First P1: 90 71 00 00 02 00 00 00 (Lc=2)
+2026-01-14 00:20:02 [INFO] TX AuthEV2First P2: 90 AF 00 00 20... (CLA=90)
+2026-01-14 00:20:02 [INFO] AuthEV2First SUCCESS
+2026-01-14 00:20:02 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-14 00:20:02 [INFO] RX Select NDEF AID: 9000
+2026-01-14 00:20:02 [INFO] Authentication successful. Configuring SDM file settings...
+2026-01-14 00:20:02 [INFO] TX ChangeFileSettings (SDM): 90 5F 00 00 10 02 40 E0 00 C6 21 00 27 00 00 3A 00 00 46 00 00 00
+2026-01-14 00:20:02 [INFO] RX ChangeFileSettings: 91AE
+2026-01-14 00:20:02 [WARNING] SDM Config skipped/failed: SDM Config Failed: 91AE
+2026-01-14 00:20:02 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-14 00:20:02 [INFO] TX AuthEV2First P1: 90 71 00 00 02 00 00 00 (Lc=2)
+2026-01-14 00:20:02 [INFO] TX AuthEV2First P2: 90 AF 00 00 20... (CLA=90)
+2026-01-14 00:20:02 [INFO] AuthEV2First SUCCESS
+2026-01-14 00:20:02 [INFO] Authenticated with default key. Changing keys...
+2026-01-14 00:20:02 [INFO] TX ChangeKey 0: 90 C4 00 00 21 00 C8... (Lc=33, EncLen=32)
+2026-01-14 00:20:02 [INFO] RX ChangeKey 0: 917E
+2026-01-14 00:20:02 [WARNING] ChangeKey 0 got 917E, trying without Le...
+2026-01-14 00:20:02 [INFO] RX ChangeKey 0 (no Le): 917E
+2026-01-14 00:20:02 [WARNING] Seal skipped: Failed to change Master Key
+2026-01-14 00:20:02 [INFO] Successfully initialized tag. IVI: FC177102, UID: 046F8FB21F1E90, Type: NTAG_UNKNOWN
+2026-01-14 00:20:02 [WARNING] Registration failed for 046F8FB21F1E90, adding to offline queue: Unauthorized
+2026-01-14 00:23:07 [INFO] Starting UNICA NFC Initializer
+2026-01-14 00:23:33 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-14 00:23:33 [INFO] RX Select NDEF AID: 9000
+2026-01-14 00:23:33 [INFO] Starting NTAG 424 DNA SUN initialization for IVI: FC177102
+2026-01-14 00:23:33 [INFO] Target Tag UID: 046F8FB21F1E90
+2026-01-14 00:23:33 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-14 00:23:33 [INFO] RX Select NDEF AID: 6985
+2026-01-14 00:23:33 [WARNING] SELECT NDEF AID failed with 6985, reconnecting and retrying once...
+2026-01-14 00:23:33 [INFO] Attempting reconnect to tag...
+2026-01-14 00:23:33 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-14 00:23:33 [INFO] RX Select NDEF AID: 9000
+2026-01-14 00:23:33 [INFO] URL Template: https://unicahistory.com/v/FC177102?uid=00000000000000&ctr=000000&cmac=0000000000000000
+2026-01-14 00:23:33 [INFO] SDM Offsets - UID: 39, CTR: 58, CMAC: 70
+2026-01-14 00:23:33 [INFO] NDEF URL template written. Configuring SDM...
+2026-01-14 00:23:34 [INFO] Configuring SDM/SUN. Offsets: UID=39, CTR=58, CMAC=70
+2026-01-14 00:23:34 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-14 00:23:34 [INFO] Attempting authentication for SDM configuration...
+2026-01-14 00:23:34 [INFO] TX AuthEV2First P1: 90 71 00 00 02 00 00 00 (Lc=2)
+2026-01-14 00:23:34 [INFO] TX AuthEV2First P2: 90 AF 00 00 20... (CLA=90)
+2026-01-14 00:23:34 [INFO] AuthEV2First SUCCESS
+2026-01-14 00:23:34 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-14 00:23:34 [INFO] RX Select NDEF AID: 9000
+2026-01-14 00:23:34 [INFO] Authentication successful. Configuring SDM file settings...
+2026-01-14 00:23:34 [INFO] TX ChangeFileSettings (SDM): 90 5F 00 00 10 02 40 E0 00 C6 21 00 27 00 00 3A 00 00 46 00 00 00
+2026-01-14 00:23:34 [INFO] RX ChangeFileSettings: 91AE
+2026-01-14 00:23:34 [WARNING] SDM Config skipped/failed: SDM Config Failed: 91AE
+2026-01-14 00:23:34 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-14 00:23:34 [INFO] TX AuthEV2First P1: 90 71 00 00 02 00 00 00 (Lc=2)
+2026-01-14 00:23:34 [INFO] TX AuthEV2First P2: 90 AF 00 00 20... (CLA=90)
+2026-01-14 00:23:34 [INFO] AuthEV2First SUCCESS
+2026-01-14 00:23:34 [INFO] Authenticated with default key. Changing keys...
+2026-01-14 00:23:34 [INFO] TX ChangeKey 0: 90 C4 00 00 21 00 C8... (Lc=33, EncLen=32)
+2026-01-14 00:23:34 [INFO] RX ChangeKey 0: 917E
+2026-01-14 00:23:34 [WARNING] ChangeKey 0 got 917E, trying without Le...
+2026-01-14 00:23:34 [INFO] RX ChangeKey 0 (no Le): 917E
+2026-01-14 00:23:34 [WARNING] Seal skipped: Failed to change Master Key
+2026-01-14 00:23:34 [INFO] Successfully initialized tag. IVI: FC177102, UID: 046F8FB21F1E90, Type: NTAG_UNKNOWN
+2026-01-14 00:23:34 [WARNING] Registration failed for 046F8FB21F1E90, adding to offline queue: Unauthorized
+2026-01-14 00:24:04 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-14 00:24:04 [INFO] RX Select NDEF AID: 9000
+2026-01-14 00:24:05 [INFO] Starting NTAG 424 DNA SUN initialization for IVI: FC177102
+2026-01-14 00:24:05 [INFO] Target Tag UID: 04708FB21F1E90
+2026-01-14 00:24:05 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-14 00:24:05 [INFO] RX Select NDEF AID: 6985
+2026-01-14 00:24:05 [WARNING] SELECT NDEF AID failed with 6985, reconnecting and retrying once...
+2026-01-14 00:24:05 [INFO] Attempting reconnect to tag...
+2026-01-14 00:24:05 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-14 00:24:05 [INFO] RX Select NDEF AID: 9000
+2026-01-14 00:24:05 [INFO] URL Template: https://unicahistory.com/v/FC177102?uid=00000000000000&ctr=000000&cmac=0000000000000000
+2026-01-14 00:24:05 [INFO] SDM Offsets - UID: 39, CTR: 58, CMAC: 70
+2026-01-14 00:24:05 [INFO] NDEF URL template written. Configuring SDM...
+2026-01-14 00:24:05 [INFO] Configuring SDM/SUN. Offsets: UID=39, CTR=58, CMAC=70
+2026-01-14 00:24:05 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-14 00:24:05 [INFO] Attempting authentication for SDM configuration...
+2026-01-14 00:24:05 [INFO] TX AuthEV2First P1: 90 71 00 00 02 00 00 00 (Lc=2)
+2026-01-14 00:24:05 [INFO] TX AuthEV2First P2: 90 AF 00 00 20... (CLA=90)
+2026-01-14 00:24:05 [INFO] AuthEV2First SUCCESS
+2026-01-14 00:24:05 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-14 00:24:05 [INFO] RX Select NDEF AID: 9000
+2026-01-14 00:24:05 [INFO] Authentication successful. Configuring SDM file settings...
+2026-01-14 00:24:05 [INFO] TX ChangeFileSettings (SDM): 90 5F 00 00 10 02 40 E0 00 C6 21 00 27 00 00 3A 00 00 46 00 00 00
+2026-01-14 00:24:05 [INFO] RX ChangeFileSettings: 91AE
+2026-01-14 00:24:05 [WARNING] SDM Config skipped/failed: SDM Config Failed: 91AE
+2026-01-14 00:24:05 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-14 00:24:05 [INFO] TX AuthEV2First P1: 90 71 00 00 02 00 00 00 (Lc=2)
+2026-01-14 00:24:05 [INFO] TX AuthEV2First P2: 90 AF 00 00 20... (CLA=90)
+2026-01-14 00:24:05 [INFO] AuthEV2First SUCCESS
+2026-01-14 00:24:05 [INFO] Authenticated with default key. Changing keys...
+2026-01-14 00:24:05 [INFO] TX ChangeKey 0: 90 C4 00 00 21 00 C8... (Lc=33, EncLen=32)
+2026-01-14 00:24:05 [INFO] RX ChangeKey 0: 917E
+2026-01-14 00:24:05 [WARNING] ChangeKey 0 got 917E, trying without Le...
+2026-01-14 00:24:05 [INFO] RX ChangeKey 0 (no Le): 917E
+2026-01-14 00:24:05 [WARNING] Seal skipped: Failed to change Master Key
+2026-01-14 00:24:05 [INFO] Successfully initialized tag. IVI: FC177102, UID: 04708FB21F1E90, Type: NTAG_UNKNOWN
+2026-01-14 00:24:05 [WARNING] Registration failed for 04708FB21F1E90, adding to offline queue: Unauthorized
+2026-01-14 00:26:18 [INFO] Starting UNICA NFC Initializer
+2026-01-14 00:26:52 [INFO] Starting UNICA NFC Initializer
+2026-01-14 00:27:06 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-14 00:27:06 [INFO] RX Select NDEF AID: 9000
+2026-01-14 00:27:06 [INFO] Starting NTAG 424 DNA SUN initialization for IVI: FC177102
+2026-01-14 00:27:06 [INFO] Target Tag UID: 04708FB21F1E90
+2026-01-14 00:27:06 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-14 00:27:06 [INFO] RX Select NDEF AID: 6985
+2026-01-14 00:27:06 [WARNING] SELECT NDEF AID failed with 6985, reconnecting and retrying once...
+2026-01-14 00:27:06 [INFO] Attempting reconnect to tag...
+2026-01-14 00:27:07 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-14 00:27:07 [INFO] RX Select NDEF AID: 9000
+2026-01-14 00:27:07 [INFO] URL Template: https://unicahistory.com/v/FC177102?uid=00000000000000&ctr=000000&cmac=0000000000000000
+2026-01-14 00:27:07 [INFO] SDM Offsets - UID: 39, CTR: 58, CMAC: 70
+2026-01-14 00:27:07 [INFO] NDEF URL template written. Configuring SDM...
+2026-01-14 00:27:07 [INFO] Configuring SDM/SUN. Offsets: UID=39, CTR=58, CMAC=70
+2026-01-14 00:27:07 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-14 00:27:07 [INFO] Attempting authentication for SDM configuration...
+2026-01-14 00:27:07 [INFO] TX AuthEV2First P1: 90 71 00 00 02 00 00 00 (Lc=2)
+2026-01-14 00:27:07 [INFO] TX AuthEV2First P2: 90 AF 00 00 20... (CLA=90)
+2026-01-14 00:27:07 [INFO] AuthEV2First SUCCESS
+2026-01-14 00:27:07 [INFO] TX Select NDEF AID: 00 A4 04 00 07 D2 76 00 00 85 01 01 00
+2026-01-14 00:27:07 [INFO] RX Select NDEF AID: 9000
+2026-01-14 00:27:07 [INFO] Authentication successful. Configuring SDM file settings...
+2026-01-14 00:27:07 [INFO] TX ChangeFileSettings (SDM): 90 5F 00 00 10 02 40 E0 00 C6 21 00 27 00 00 3A 00 00 46 00 00 00
+2026-01-14 00:27:07 [INFO] RX ChangeFileSettings: 91AE
+2026-01-14 00:27:07 [WARNING] SDM Config skipped/failed: SDM Config Failed: 91AE
+2026-01-14 00:27:07 [INFO] Attempting to switch to DESFire/PICC context...
+2026-01-14 00:27:07 [INFO] TX AuthEV2First P1: 90 71 00 00 02 00 00 00 (Lc=2)
+2026-01-14 00:27:07 [INFO] TX AuthEV2First P2: 90 AF 00 00 20... (CLA=90)
+2026-01-14 00:27:07 [INFO] AuthEV2First SUCCESS
+2026-01-14 00:27:07 [INFO] Authenticated with default key. Changing keys...
+2026-01-14 00:27:07 [INFO] TX ChangeKey 0: 90 C4 00 00 21 00 C8... (Lc=33, EncLen=32)
+2026-01-14 00:27:07 [INFO] RX ChangeKey 0: 917E
+2026-01-14 00:27:07 [WARNING] ChangeKey 0 got 917E, trying without Le...
+2026-01-14 00:27:07 [INFO] RX ChangeKey 0 (no Le): 917E
+2026-01-14 00:27:07 [WARNING] Seal skipped: Failed to change Master Key
+2026-01-14 00:27:07 [INFO] Successfully initialized tag. IVI: FC177102, UID: 04708FB21F1E90, Type: NTAG_UNKNOWN
+2026-01-14 00:27:07 [WARNING] Registration failed for 04708FB21F1E90, adding to offline queue: Unauthorized
+2026-01-14 00:30:25 [INFO] Starting UNICA NFC Initializer
+2026-01-14 00:32:19 [INFO] Starting UNICA NFC Initializer
+2026-01-14 00:35:00 [INFO] Starting UNICA NFC Initializer
+2026-01-14 00:39:07 [INFO] Starting UNICA NFC Initializer
+2026-01-14 00:42:01 [INFO] Starting UNICA NFC Initializer
+2026-01-14 00:44:47 [INFO] Starting UNICA NFC Initializer
